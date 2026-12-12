@@ -421,7 +421,7 @@ button {
 
 /* Labels in the 3D scene */
 .planet-label {
-  transform: translateY(-16px);
+  transform: translateY(16px);
   font-size: 0.72rem;
   color: var(--muted);
   pointer-events: none;
@@ -455,9 +455,8 @@ button {
 
 .reticle__name {
   position: absolute;
-  left: 42px;
-  top: 50%;
-  transform: translateY(-50%);
+  left: 34px;
+  bottom: 30px;
   font-size: 0.8rem;
   font-stretch: 120%;
   color: var(--accent);
