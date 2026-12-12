@@ -1,0 +1,2660 @@
+{
+ "absolute_magnitude_h": 21.88,
+ "close_approach_data": [
+  {
+   "close_approach_date": "1900-12-17",
+   "close_approach_date_full": "1900-Dec-17 06:30",
+   "epoch_date_close_approach": -2178725400000,
+   "miss_distance": {
+    "astronomical": "0.4680053706",
+    "kilometers": "70012606.590320622",
+    "lunar": "182.0540891634",
+    "miles": "43503816.4364517036"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "75861.795677972",
+    "kilometers_per_second": "21.0727210217",
+    "miles_per_hour": "47137.5696533488"
+   }
+  },
+  {
+   "close_approach_date": "1901-10-24",
+   "close_approach_date_full": "1901-Oct-24 10:24",
+   "epoch_date_close_approach": -2151840960000,
+   "miss_distance": {
+    "astronomical": "0.419202371",
+    "kilometers": "62711781.80054977",
+    "lunar": "163.069722319",
+    "miles": "38967294.273416026"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37656.4329187657",
+    "kilometers_per_second": "10.4601202552",
+    "miles_per_hour": "23398.2429988853"
+   }
+  },
+  {
+   "close_approach_date": "1902-05-29",
+   "close_approach_date_full": "1902-May-29 04:23",
+   "epoch_date_close_approach": -2133113820000,
+   "miss_distance": {
+    "astronomical": "0.1940314288",
+    "kilometers": "29026688.461536656",
+    "lunar": "75.4782258032",
+    "miles": "18036347.8534356128"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37595.1234702326",
+    "kilometers_per_second": "10.4430898528",
+    "miles_per_hour": "23360.1476918232"
+   }
+  },
+  {
+   "close_approach_date": "1904-09-10",
+   "close_approach_date_full": "1904-Sep-10 15:55",
+   "epoch_date_close_approach": -2060928300000,
+   "miss_distance": {
+    "astronomical": "0.0842705162",
+    "kilometers": "12606689.727320494",
+    "lunar": "32.7812308018",
+    "miles": "7833433.7554070572"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "38075.8775443207",
+    "kilometers_per_second": "10.5766326512",
+    "miles_per_hour": "23658.8695774697"
+   }
+  },
+  {
+   "close_approach_date": "1908-01-12",
+   "close_approach_date_full": "1908-Jan-12 03:59",
+   "epoch_date_close_approach": -1955649660000,
+   "miss_distance": {
+    "astronomical": "0.2316404396",
+    "kilometers": "34652916.370023652",
+    "lunar": "90.1081310044",
+    "miles": "21532323.7652123176"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "26952.1349750256",
+    "kilometers_per_second": "7.4867041597",
+    "miles_per_hour": "16747.0085348985"
+   }
+  },
+  {
+   "close_approach_date": "1908-09-23",
+   "close_approach_date_full": "1908-Sep-23 23:46",
+   "epoch_date_close_approach": -1933546440000,
+   "miss_distance": {
+    "astronomical": "0.4465400389",
+    "kilometers": "66801438.689157143",
+    "lunar": "173.7040751321",
+    "miles": "41508489.2272208534"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36960.9384151325",
+    "kilometers_per_second": "10.2669273375",
+    "miles_per_hour": "22966.0897613361"
+   }
+  },
+  {
+   "close_approach_date": "1909-07-15",
+   "close_approach_date_full": "1909-Jul-15 06:44",
+   "epoch_date_close_approach": -1908119760000,
+   "miss_distance": {
+    "astronomical": "0.4215223927",
+    "kilometers": "63058852.105223549",
+    "lunar": "163.9722107603",
+    "miles": "39182953.7604770162"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "69015.8763870134",
+    "kilometers_per_second": "19.1710767742",
+    "miles_per_hour": "42883.7816361418"
+   }
+  },
+  {
+   "close_approach_date": "1913-08-15",
+   "close_approach_date_full": "1913-Aug-15 13:35",
+   "epoch_date_close_approach": -1779186300000,
+   "miss_distance": {
+    "astronomical": "0.0839310878",
+    "kilometers": "12555911.961662986",
+    "lunar": "32.6491931542",
+    "miles": "7801881.9149057668"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "35077.6388413634",
+    "kilometers_per_second": "9.743788567",
+    "miles_per_hour": "21795.8806456238"
+   }
+  },
+  {
+   "close_approach_date": "1914-11-10",
+   "close_approach_date_full": "1914-Nov-10 14:03",
+   "epoch_date_close_approach": -1740131820000,
+   "miss_distance": {
+    "astronomical": "0.3722006686",
+    "kilometers": "55680427.235135882",
+    "lunar": "144.7860600854",
+    "miles": "34598213.1434518916"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35345.2559321741",
+    "kilometers_per_second": "9.8181266478",
+    "miles_per_hour": "21962.1674985223"
+   }
+  },
+  {
+   "close_approach_date": "1915-04-21",
+   "close_approach_date_full": "1915-Apr-21 09:08",
+   "epoch_date_close_approach": -1726152720000,
+   "miss_distance": {
+    "astronomical": "0.202368971",
+    "kilometers": "30273967.01569177",
+    "lunar": "78.721529719",
+    "miles": "18811370.808695626"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40353.1405726522",
+    "kilometers_per_second": "11.2092057146",
+    "miles_per_hour": "25073.872263046"
+   }
+  },
+  {
+   "close_approach_date": "1915-08-13",
+   "close_approach_date_full": "1915-Aug-13 19:58",
+   "epoch_date_close_approach": -1716264120000,
+   "miss_distance": {
+    "astronomical": "0.3779579788",
+    "kilometers": "56541708.577985156",
+    "lunar": "147.0256537532",
+    "miles": "35133388.5534849128"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "26107.4383181207",
+    "kilometers_per_second": "7.2520661995",
+    "miles_per_hour": "16222.1468816123"
+   }
+  },
+  {
+   "close_approach_date": "1918-11-04",
+   "close_approach_date_full": "1918-Nov-04 03:31",
+   "epoch_date_close_approach": -1614457740000,
+   "miss_distance": {
+    "astronomical": "0.1093857722",
+    "kilometers": "16363878.529425214",
+    "lunar": "42.5510653858",
+    "miles": "10168042.6197833932"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "36923.3264535149",
+    "kilometers_per_second": "10.2564795704",
+    "miles_per_hour": "22942.7191510743"
+   }
+  },
+  {
+   "close_approach_date": "1920-12-26",
+   "close_approach_date_full": "1920-Dec-26 12:31",
+   "epoch_date_close_approach": -1546774140000,
+   "miss_distance": {
+    "astronomical": "0.3062891918",
+    "kilometers": "45820210.697301466",
+    "lunar": "119.1464956102",
+    "miles": "28471358.6928575908"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "53428.879162224",
+    "kilometers_per_second": "14.8413553228",
+    "miles_per_hour": "33198.6277216608"
+   }
+  },
+  {
+   "close_approach_date": "1921-10-10",
+   "close_approach_date_full": "1921-Oct-10 19:10",
+   "epoch_date_close_approach": -1521867000000,
+   "miss_distance": {
+    "astronomical": "0.4417184661",
+    "kilometers": "66080141.668227207",
+    "lunar": "171.8284833129",
+    "miles": "41060296.0414091766"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38150.9055046656",
+    "kilometers_per_second": "10.5974737513",
+    "miles_per_hour": "23705.489034274"
+   }
+  },
+  {
+   "close_approach_date": "1922-06-27",
+   "close_approach_date_full": "1922-Jun-27 20:55",
+   "epoch_date_close_approach": -1499396700000,
+   "miss_distance": {
+    "astronomical": "0.2520576407",
+    "kilometers": "37707286.165945309",
+    "lunar": "98.0504222323",
+    "miles": "23430221.1497269042"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "46231.6785874286",
+    "kilometers_per_second": "12.842132941",
+    "miles_per_hour": "28726.5671756164"
+   }
+  },
+  {
+   "close_approach_date": "1923-01-06",
+   "close_approach_date_full": "1923-Jan-06 08:02",
+   "epoch_date_close_approach": -1482767880000,
+   "miss_distance": {
+    "astronomical": "0.0274762522",
+    "kilometers": "4110388.804702814",
+    "lunar": "10.6882621058",
+    "miles": "2554077.1691102732"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "30757.2376941242",
+    "kilometers_per_second": "8.5436771373",
+    "miles_per_hour": "19111.3513883296"
+   }
+  },
+  {
+   "close_approach_date": "1927-12-04",
+   "close_approach_date_full": "1927-Dec-04 03:58",
+   "epoch_date_close_approach": -1327867320000,
+   "miss_distance": {
+    "astronomical": "0.2968280136",
+    "kilometers": "44404838.590891032",
+    "lunar": "115.4660972904",
+    "miles": "27591887.2475669616"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29844.8866552109",
+    "kilometers_per_second": "8.2902462931",
+    "miles_per_hour": "18544.451933067"
+   }
+  },
+  {
+   "close_approach_date": "1928-03-11",
+   "close_approach_date_full": "1928-Mar-11 10:02",
+   "epoch_date_close_approach": -1319378280000,
+   "miss_distance": {
+    "astronomical": "0.2289204799",
+    "kilometers": "34246016.192417813",
+    "lunar": "89.0500666811",
+    "miles": "21279487.7190112994"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38440.5685563978",
+    "kilometers_per_second": "10.6779357101",
+    "miles_per_hour": "23885.4743899462"
+   }
+  },
+  {
+   "close_approach_date": "1928-09-09",
+   "close_approach_date_full": "1928-Sep-09 08:06",
+   "epoch_date_close_approach": -1303660440000,
+   "miss_distance": {
+    "astronomical": "0.4305347245",
+    "kilometers": "64407077.746236815",
+    "lunar": "167.4780078305",
+    "miles": "40020702.326885447"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34243.4522058391",
+    "kilometers_per_second": "9.5120700572",
+    "miles_per_hour": "21277.5495109004"
+   }
+  },
+  {
+   "close_approach_date": "1934-10-27",
+   "close_approach_date_full": "1934-Oct-27 23:18",
+   "epoch_date_close_approach": -1110156120000,
+   "miss_distance": {
+    "astronomical": "0.4115673695",
+    "kilometers": "61569601.838702965",
+    "lunar": "160.0997067355",
+    "miles": "38257576.555172317"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37372.1014402348",
+    "kilometers_per_second": "10.381139289",
+    "miles_per_hour": "23221.5704754614"
+   }
+  },
+  {
+   "close_approach_date": "1935-05-21",
+   "close_approach_date_full": "1935-May-21 23:08",
+   "epoch_date_close_approach": -1092358320000,
+   "miss_distance": {
+    "astronomical": "0.1926079118",
+    "kilometers": "28813733.350427866",
+    "lunar": "74.9244776902",
+    "miles": "17904023.6833459108"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37904.4848473315",
+    "kilometers_per_second": "10.5290235687",
+    "miles_per_hour": "23552.3728208322"
+   }
+  },
+  {
+   "close_approach_date": "1941-01-04",
+   "close_approach_date_full": "1941-Jan-04 19:01",
+   "epoch_date_close_approach": -914821140000,
+   "miss_distance": {
+    "astronomical": "0.2296434479",
+    "kilometers": "34354170.665295973",
+    "lunar": "89.3313012331",
+    "miles": "21346691.7921635074"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33139.6781813187",
+    "kilometers_per_second": "9.2054661615",
+    "miles_per_hour": "20591.7072566088"
+   }
+  },
+  {
+   "close_approach_date": "1941-09-28",
+   "close_approach_date_full": "1941-Sep-28 09:22",
+   "epoch_date_close_approach": -891787080000,
+   "miss_distance": {
+    "astronomical": "0.4469804424",
+    "kilometers": "66867322.114697688",
+    "lunar": "173.8753920936",
+    "miles": "41549427.2895285744"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37393.0732021489",
+    "kilometers_per_second": "10.3869647784",
+    "miles_per_hour": "23234.6015127464"
+   }
+  },
+  {
+   "close_approach_date": "1942-07-12",
+   "close_approach_date_full": "1942-Jul-12 08:40",
+   "epoch_date_close_approach": -866992800000,
+   "miss_distance": {
+    "astronomical": "0.3769739098",
+    "kilometers": "56394493.951652126",
+    "lunar": "146.6428509122",
+    "miles": "35041913.6264302988"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "63405.3403695251",
+    "kilometers_per_second": "17.6125945471",
+    "miles_per_hour": "39397.6127423863"
+   }
+  },
+  {
+   "close_approach_date": "1947-11-16",
+   "close_approach_date_full": "1947-Nov-16 05:06",
+   "epoch_date_close_approach": -698266440000,
+   "miss_distance": {
+    "astronomical": "0.3550587439",
+    "kilometers": "53116031.812315493",
+    "lunar": "138.1178513771",
+    "miles": "33004771.7165720834"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34286.5688013715",
+    "kilometers_per_second": "9.5240468893",
+    "miles_per_hour": "21304.3404866077"
+   }
+  },
+  {
+   "close_approach_date": "1948-04-10",
+   "close_approach_date_full": "1948-Apr-10 18:29",
+   "epoch_date_close_approach": -685603860000,
+   "miss_distance": {
+    "astronomical": "0.2087372615",
+    "kilometers": "31226649.710033005",
+    "lunar": "81.1987947235",
+    "miles": "19403340.384965269"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40651.5452944824",
+    "kilometers_per_second": "11.2920959151",
+    "miles_per_hour": "25259.2893525632"
+   }
+  },
+  {
+   "close_approach_date": "1948-08-22",
+   "close_approach_date_full": "1948-Aug-22 06:11",
+   "epoch_date_close_approach": -674070540000,
+   "miss_distance": {
+    "astronomical": "0.3957135362",
+    "kilometers": "59197902.145687894",
+    "lunar": "153.9325655818",
+    "miles": "36783870.7025811772"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29133.8833717896",
+    "kilometers_per_second": "8.0927453811",
+    "miles_per_hour": "18102.6621428767"
+   }
+  },
+  {
+   "close_approach_date": "1953-12-24",
+   "close_approach_date_full": "1953-Dec-24 04:26",
+   "epoch_date_close_approach": -505596840000,
+   "miss_distance": {
+    "astronomical": "0.353491438",
+    "kilometers": "52881566.18803706",
+    "lunar": "137.508169382",
+    "miles": "32859081.533389028"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "60542.8781442034",
+    "kilometers_per_second": "16.8174661512",
+    "miles_per_hour": "37618.9900335468"
+   }
+  },
+  {
+   "close_approach_date": "1954-10-15",
+   "close_approach_date_full": "1954-Oct-15 13:55",
+   "epoch_date_close_approach": -480074700000,
+   "miss_distance": {
+    "astronomical": "0.4361755147",
+    "kilometers": "65250927.945273689",
+    "lunar": "169.6722752183",
+    "miles": "40545046.5264033482"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38124.6717321367",
+    "kilometers_per_second": "10.5901865923",
+    "miles_per_hour": "23689.1883882268"
+   }
+  },
+  {
+   "close_approach_date": "1955-06-21",
+   "close_approach_date_full": "1955-Jun-21 00:43",
+   "epoch_date_close_approach": -458608620000,
+   "miss_distance": {
+    "astronomical": "0.2242400659",
+    "kilometers": "33545836.227299633",
+    "lunar": "87.2293856351",
+    "miles": "20844416.0632276154"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "41566.855179897",
+    "kilometers_per_second": "11.5463486611",
+    "miles_per_hour": "25828.0273199754"
+   }
+  },
+  {
+   "close_approach_date": "1960-01-24",
+   "close_approach_date_full": "1960-Jan-24 22:18",
+   "epoch_date_close_approach": -313551720000,
+   "miss_distance": {
+    "astronomical": "0.1153963674",
+    "kilometers": "17263050.768777438",
+    "lunar": "44.8891869186",
+    "miles": "10726762.3411391244"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "42890.7040858346",
+    "kilometers_per_second": "11.9140844683",
+    "miles_per_hour": "26650.6155471121"
+   }
+  },
+  {
+   "close_approach_date": "1960-12-11",
+   "close_approach_date_full": "1960-Dec-11 16:22",
+   "epoch_date_close_approach": -285752280000,
+   "miss_distance": {
+    "astronomical": "0.2761994852",
+    "kilometers": "41318854.681016524",
+    "lunar": "107.4415997428",
+    "miles": "25674345.7635510712"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "27835.6409701041",
+    "kilometers_per_second": "7.7321224917",
+    "miles_per_hour": "17295.9848016739"
+   }
+  },
+  {
+   "close_approach_date": "1961-02-28",
+   "close_approach_date_full": "1961-Feb-28 20:41",
+   "epoch_date_close_approach": -278911140000,
+   "miss_distance": {
+    "astronomical": "0.2329689194",
+    "kilometers": "34851654.118441678",
+    "lunar": "90.6249096466",
+    "miles": "21655813.6757760364"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36366.5639238178",
+    "kilometers_per_second": "10.1018233122",
+    "miles_per_hour": "22596.7685669967"
+   }
+  },
+  {
+   "close_approach_date": "1961-09-14",
+   "close_approach_date_full": "1961-Sep-14 09:38",
+   "epoch_date_close_approach": -261843720000,
+   "miss_distance": {
+    "astronomical": "0.4370114599",
+    "kilometers": "65375983.566630413",
+    "lunar": "169.9974579011",
+    "miles": "40622752.4862411794"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35271.1392271977",
+    "kilometers_per_second": "9.7975386742",
+    "miles_per_hour": "21916.1142603662"
+   }
+  },
+  {
+   "close_approach_date": "1967-10-31",
+   "close_approach_date_full": "1967-Oct-31 15:37",
+   "epoch_date_close_approach": -68458980000,
+   "miss_distance": {
+    "astronomical": "0.4035925627",
+    "kilometers": "60376587.727761449",
+    "lunar": "156.9975068903",
+    "miles": "37516271.9613840362"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37056.8331662688",
+    "kilometers_per_second": "10.2935647684",
+    "miles_per_hour": "23025.6750304519"
+   }
+  },
+  {
+   "close_approach_date": "1968-05-13",
+   "close_approach_date_full": "1968-May-13 17:23",
+   "epoch_date_close_approach": -51604620000,
+   "miss_distance": {
+    "astronomical": "0.1930191356",
+    "kilometers": "28875251.555001172",
+    "lunar": "75.0844437484",
+    "miles": "17942249.3231212936"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38514.8519493754",
+    "kilometers_per_second": "10.6985699859",
+    "miles_per_hour": "23931.6312015438"
+   }
+  },
+  {
+   "close_approach_date": "1974-01-03",
+   "close_approach_date_full": "1974-Jan-03 13:27",
+   "epoch_date_close_approach": 126451620000,
+   "miss_distance": {
+    "astronomical": "0.2348643458",
+    "kilometers": "35135205.870623446",
+    "lunar": "91.3622305162",
+    "miles": "21832004.5645017148"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36789.3616779968",
+    "kilometers_per_second": "10.2192671328",
+    "miles_per_hour": "22859.4786493086"
+   }
+  },
+  {
+   "close_approach_date": "1974-03-19",
+   "close_approach_date_full": "1974-Mar-19 05:49",
+   "epoch_date_close_approach": 132904140000,
+   "miss_distance": {
+    "astronomical": "0.0898520388",
+    "kilometers": "13441673.619637356",
+    "lunar": "34.9524430932",
+    "miles": "8352268.6873972728"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "39863.9723548248",
+    "kilometers_per_second": "11.0733256541",
+    "miles_per_hour": "24769.9221556966"
+   }
+  },
+  {
+   "close_approach_date": "1974-09-30",
+   "close_approach_date_full": "1974-Sep-30 23:43",
+   "epoch_date_close_approach": 149816580000,
+   "miss_distance": {
+    "astronomical": "0.4476672588",
+    "kilometers": "66970068.385218756",
+    "lunar": "174.1425636732",
+    "miles": "41613270.8615645928"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37597.2919214965",
+    "kilometers_per_second": "10.4436922004",
+    "miles_per_hour": "23361.4950831099"
+   }
+  },
+  {
+   "close_approach_date": "1975-07-11",
+   "close_approach_date_full": "1975-Jul-11 01:17",
+   "epoch_date_close_approach": 174273420000,
+   "miss_distance": {
+    "astronomical": "0.3552971398",
+    "kilometers": "53151695.331172226",
+    "lunar": "138.2105873822",
+    "miles": "33026931.9996036788"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "60636.7095717686",
+    "kilometers_per_second": "16.8435304366",
+    "miles_per_hour": "37677.2932336359"
+   }
+  },
+  {
+   "close_approach_date": "1980-11-16",
+   "close_approach_date_full": "1980-Nov-16 18:23",
+   "epoch_date_close_approach": 343246980000,
+   "miss_distance": {
+    "astronomical": "0.3522651917",
+    "kilometers": "52698122.353461679",
+    "lunar": "137.0311595713",
+    "miles": "32745094.8202180102"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34008.2213956411",
+    "kilometers_per_second": "9.4467281655",
+    "miles_per_hour": "21131.3862333082"
+   }
+  },
+  {
+   "close_approach_date": "1981-04-09",
+   "close_approach_date_full": "1981-Apr-09 07:18",
+   "epoch_date_close_approach": 355648680000,
+   "miss_distance": {
+    "astronomical": "0.2099941108",
+    "kilometers": "31414671.688223996",
+    "lunar": "81.6877091012",
+    "miles": "19520171.8246673048"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40699.2226036709",
+    "kilometers_per_second": "11.3053396121",
+    "miles_per_hour": "25288.9141783754"
+   }
+  },
+  {
+   "close_approach_date": "1981-08-24",
+   "close_approach_date_full": "1981-Aug-24 04:23",
+   "epoch_date_close_approach": 367474980000,
+   "miss_distance": {
+    "astronomical": "0.3987216105",
+    "kilometers": "59647903.653769635",
+    "lunar": "155.1027064845",
+    "miles": "37063488.673645563"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29687.9088907932",
+    "kilometers_per_second": "8.2466413586",
+    "miles_per_hour": "18446.9120549487"
+   }
+  },
+  {
+   "close_approach_date": "1986-12-24",
+   "close_approach_date_full": "1986-Dec-24 21:18",
+   "epoch_date_close_approach": 535843080000,
+   "miss_distance": {
+    "astronomical": "0.3515709469",
+    "kilometers": "52594264.810123103",
+    "lunar": "136.7610983441",
+    "miles": "32680560.7352727014"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "60274.7083363399",
+    "kilometers_per_second": "16.7429745379",
+    "miles_per_hour": "37452.3597437663"
+   }
+  },
+  {
+   "close_approach_date": "1987-10-15",
+   "close_approach_date_full": "1987-Oct-15 17:37",
+   "epoch_date_close_approach": 561317820000,
+   "miss_distance": {
+    "astronomical": "0.4372409521",
+    "kilometers": "65410315.110932027",
+    "lunar": "170.0867303669",
+    "miles": "40644085.1186628926"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38195.0804434817",
+    "kilometers_per_second": "10.6097445676",
+    "miles_per_hour": "23732.93762334"
+   }
+  },
+  {
+   "close_approach_date": "1988-05-11",
+   "close_approach_date_full": "1988-May-11 20:27",
+   "epoch_date_close_approach": 579385620000,
+   "miss_distance": {
+    "astronomical": "0.0836541422",
+    "kilometers": "12514481.489797114",
+    "lunar": "32.5414613158",
+    "miles": "7776138.2134396132"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "38282.8408245",
+    "kilometers_per_second": "10.6341224513",
+    "miles_per_hour": "23787.4685112011"
+   }
+  },
+  {
+   "close_approach_date": "1988-06-21",
+   "close_approach_date_full": "1988-Jun-21 10:13",
+   "epoch_date_close_approach": 582891180000,
+   "miss_distance": {
+    "astronomical": "0.227101821",
+    "kilometers": "33973948.69472127",
+    "lunar": "88.342608369",
+    "miles": "21110432.815122726"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "41949.8602608049",
+    "kilometers_per_second": "11.6527389613",
+    "miles_per_hour": "26066.0117826096"
+   }
+  },
+  {
+   "close_approach_date": "1993-12-09",
+   "close_approach_date_full": "1993-Dec-09 11:10",
+   "epoch_date_close_approach": 755435400000,
+   "miss_distance": {
+    "astronomical": "0.2835710834",
+    "kilometers": "42421630.070232358",
+    "lunar": "110.3091514426",
+    "miles": "26359578.6157402204"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "28482.441385971",
+    "kilometers_per_second": "7.9117892739",
+    "miles_per_hour": "17697.881426744"
+   }
+  },
+  {
+   "close_approach_date": "1994-03-05",
+   "close_approach_date_full": "1994-Mar-05 00:34",
+   "epoch_date_close_approach": 762827640000,
+   "miss_distance": {
+    "astronomical": "0.2313931228",
+    "kilometers": "34615918.303528436",
+    "lunar": "90.0119247692",
+    "miles": "21509334.2327309768"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37160.982963423",
+    "kilometers_per_second": "10.3224952676",
+    "miles_per_hour": "23090.3896641336"
+   }
+  },
+  {
+   "close_approach_date": "1994-09-13",
+   "close_approach_date_full": "1994-Sep-13 09:02",
+   "epoch_date_close_approach": 779446920000,
+   "miss_distance": {
+    "astronomical": "0.4349298462",
+    "kilometers": "65064578.590947594",
+    "lunar": "169.1877101718",
+    "miles": "40429254.4069770372"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34961.5461722618",
+    "kilometers_per_second": "9.7115406034",
+    "miles_per_hour": "21723.745175759"
+   }
+  },
+  {
+   "close_approach_date": "2000-10-29",
+   "close_approach_date_full": "2000-Oct-29 07:39",
+   "epoch_date_close_approach": 972805140000,
+   "miss_distance": {
+    "astronomical": "0.4085755263",
+    "kilometers": "61122028.468608981",
+    "lunar": "158.9358797307",
+    "miles": "37979467.3590906978"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37277.3888659559",
+    "kilometers_per_second": "10.3548302405",
+    "miles_per_hour": "23162.7197650713"
+   }
+  },
+  {
+   "close_approach_date": "2001-05-18",
+   "close_approach_date_full": "2001-May-18 14:06",
+   "epoch_date_close_approach": 990194760000,
+   "miss_distance": {
+    "astronomical": "0.1931144582",
+    "kilometers": "28889511.612924034",
+    "lunar": "75.1215242398",
+    "miles": "17951110.1122343092"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38103.4329056183",
+    "kilometers_per_second": "10.5842869182",
+    "miles_per_hour": "23675.9914073826"
+   }
+  },
+  {
+   "close_approach_date": "2002-07-05",
+   "close_approach_date_full": "2002-Jul-05 13:57",
+   "epoch_date_close_approach": 1025877420000,
+   "miss_distance": {
+    "astronomical": "0.0893825036",
+    "kilometers": "13371432.153827332",
+    "lunar": "34.7697939004",
+    "miles": "8308622.6644359016"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "37415.7169196497",
+    "kilometers_per_second": "10.3932546999",
+    "miles_per_hour": "23248.6714382123"
+   }
+  },
+  {
+   "close_approach_date": "2007-01-06",
+   "close_approach_date_full": "2007-Jan-06 00:02",
+   "epoch_date_close_approach": 1168041720000,
+   "miss_distance": {
+    "astronomical": "0.2307604287",
+    "kilometers": "34521268.613806869",
+    "lunar": "89.7658067643",
+    "miles": "21450521.6427140322"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33860.8801184127",
+    "kilometers_per_second": "9.4058000329",
+    "miles_per_hour": "21039.834093577"
+   }
+  },
+  {
+   "close_approach_date": "2007-09-29",
+   "close_approach_date_full": "2007-Sep-29 17:20",
+   "epoch_date_close_approach": 1191086400000,
+   "miss_distance": {
+    "astronomical": "0.446882043",
+    "kilometers": "66852601.77404841",
+    "lunar": "173.837114727",
+    "miles": "41540280.493991658"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37427.4214424323",
+    "kilometers_per_second": "10.3965059562",
+    "miles_per_hour": "23255.9441734936"
+   }
+  },
+  {
+   "close_approach_date": "2008-07-12",
+   "close_approach_date_full": "2008-Jul-12 05:58",
+   "epoch_date_close_approach": 1215842280000,
+   "miss_distance": {
+    "astronomical": "0.3745373154",
+    "kilometers": "56029984.619358198",
+    "lunar": "145.6950156906",
+    "miles": "34815418.0300832124"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "63035.5397914375",
+    "kilometers_per_second": "17.5098721643",
+    "miles_per_hour": "39167.8330442963"
+   }
+  },
+  {
+   "close_approach_date": "2011-06-04",
+   "close_approach_date_full": "2011-Jun-04 01:52",
+   "epoch_date_close_approach": 1307152320000,
+   "miss_distance": {
+    "astronomical": "0.0448178524",
+    "kilometers": "6704655.257014388",
+    "lunar": "17.4341445836",
+    "miles": "4166079.5930310344"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "33071.6460088978",
+    "kilometers_per_second": "9.1865683358",
+    "miles_per_hour": "20549.4347103621"
+   }
+  },
+  {
+   "close_approach_date": "2013-11-15",
+   "close_approach_date_full": "2013-Nov-15 21:34",
+   "epoch_date_close_approach": 1384551240000,
+   "miss_distance": {
+    "astronomical": "0.3567637524",
+    "kilometers": "53371097.452247388",
+    "lunar": "138.7810996836",
+    "miles": "33163262.1559264344"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34267.8668303644",
+    "kilometers_per_second": "9.5188518973",
+    "miles_per_hour": "21292.7198091228"
+   }
+  },
+  {
+   "close_approach_date": "2014-04-12",
+   "close_approach_date_full": "2014-Apr-12 05:17",
+   "epoch_date_close_approach": 1397279820000,
+   "miss_distance": {
+    "astronomical": "0.2081689079",
+    "kilometers": "31141625.222066173",
+    "lunar": "80.9777051731",
+    "miles": "19350508.6179842674"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40731.4367104054",
+    "kilometers_per_second": "11.3142879751",
+    "miles_per_hour": "25308.9307715294"
+   }
+  },
+  {
+   "close_approach_date": "2014-08-22",
+   "close_approach_date_full": "2014-Aug-22 22:21",
+   "epoch_date_close_approach": 1408746060000,
+   "miss_distance": {
+    "astronomical": "0.3942203378",
+    "kilometers": "58974522.845560486",
+    "lunar": "153.3517114042",
+    "miles": "36645069.2417912668"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29172.2639084799",
+    "kilometers_per_second": "8.1034066412",
+    "miles_per_hour": "18126.5103157996"
+   }
+  },
+  {
+   "close_approach_date": "2016-08-28",
+   "close_approach_date_full": "2016-Aug-28 04:45",
+   "epoch_date_close_approach": 1472359500000,
+   "miss_distance": {
+    "astronomical": "0.1223036878",
+    "kilometers": "18296371.188024986",
+    "lunar": "47.5761345542",
+    "miles": "11368837.8762213668"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "37054.6372908695",
+    "kilometers_per_second": "10.292954803",
+    "miles_per_hour": "23024.3105988739"
+   }
+  },
+  {
+   "close_approach_date": "2019-12-25",
+   "close_approach_date_full": "2019-Dec-25 11:51",
+   "epoch_date_close_approach": 1577274660000,
+   "miss_distance": {
+    "astronomical": "0.3517555838",
+    "kilometers": "52621886.097086506",
+    "lunar": "136.8329220982",
+    "miles": "32697723.8071295428"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "60214.464962986",
+    "kilometers_per_second": "16.7262402675",
+    "miles_per_hour": "37414.926854362"
+   }
+  },
+  {
+   "close_approach_date": "2020-10-15",
+   "close_approach_date_full": "2020-Oct-15 08:21",
+   "epoch_date_close_approach": 1602750060000,
+   "miss_distance": {
+    "astronomical": "0.4360432573",
+    "kilometers": "65231142.519941951",
+    "lunar": "169.6208270897",
+    "miles": "40532752.4331868838"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38207.9904440206",
+    "kilometers_per_second": "10.6133306789",
+    "miles_per_hour": "23740.9593956193"
+   }
+  },
+  {
+   "close_approach_date": "2020-10-22",
+   "close_approach_date_full": "2020-Oct-22 16:02",
+   "epoch_date_close_approach": 1603382520000,
+   "miss_distance": {
+    "astronomical": "0.0574689521",
+    "kilometers": "8597232.825292027",
+    "lunar": "22.3554223669",
+    "miles": "5342072.7624308926"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "29484.992196113",
+    "kilometers_per_second": "8.19027561",
+    "miles_per_hour": "18320.8275120792"
+   }
+  },
+  {
+   "close_approach_date": "2021-06-21",
+   "close_approach_date_full": "2021-Jun-21 09:20",
+   "epoch_date_close_approach": 1624267200000,
+   "miss_distance": {
+    "astronomical": "0.2258792663",
+    "kilometers": "33791057.115642781",
+    "lunar": "87.8670345907",
+    "miles": "20996789.2576051378"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "41619.6595899925",
+    "kilometers_per_second": "11.5610165528",
+    "miles_per_hour": "25860.837926904"
+   }
+  },
+  {
+   "close_approach_date": "2026-12-12",
+   "close_approach_date_full": "2026-Dec-12 19:48",
+   "epoch_date_close_approach": 1797104880000,
+   "miss_distance": {
+    "astronomical": "0.2764677202",
+    "kilometers": "41358982.065675974",
+    "lunar": "107.5459431578",
+    "miles": "25699279.7641734812"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "27692.2817892021",
+    "kilometers_per_second": "7.692300497",
+    "miles_per_hour": "17206.9069817406"
+   }
+  },
+  {
+   "close_approach_date": "2027-03-01",
+   "close_approach_date_full": "2027-Mar-01 12:02",
+   "epoch_date_close_approach": 1803902520000,
+   "miss_distance": {
+    "astronomical": "0.2324574197",
+    "kilometers": "34775134.852816039",
+    "lunar": "90.4259362633",
+    "miles": "21608266.8088937782"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36360.3420475985",
+    "kilometers_per_second": "10.1000950132",
+    "miles_per_hour": "22592.9025350758"
+   }
+  },
+  {
+   "close_approach_date": "2027-09-15",
+   "close_approach_date_full": "2027-Sep-15 14:40",
+   "epoch_date_close_approach": 1821019200000,
+   "miss_distance": {
+    "astronomical": "0.4362929611",
+    "kilometers": "65268497.676552857",
+    "lunar": "169.7179618679",
+    "miles": "40555963.8511771466"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35279.5604176566",
+    "kilometers_per_second": "9.7998778938",
+    "miles_per_hour": "21921.3468606267"
+   }
+  },
+  {
+   "close_approach_date": "2033-11-01",
+   "close_approach_date_full": "2033-Nov-01 11:10",
+   "epoch_date_close_approach": 2014456200000,
+   "miss_distance": {
+    "astronomical": "0.4008285423",
+    "kilometers": "59963096.163284901",
+    "lunar": "155.9223029547",
+    "miles": "37259340.2173015938"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36861.8356871806",
+    "kilometers_per_second": "10.239398802",
+    "miles_per_hour": "22904.5111801817"
+   }
+  },
+  {
+   "close_approach_date": "2034-05-12",
+   "close_approach_date_full": "2034-May-12 06:33",
+   "epoch_date_close_approach": 2031028380000,
+   "miss_distance": {
+    "astronomical": "0.1941332134",
+    "kilometers": "29041915.220895458",
+    "lunar": "75.5178200126",
+    "miles": "18045809.3229670004"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38700.1606067006",
+    "kilometers_per_second": "10.750044613",
+    "miles_per_hour": "24046.774794758"
+   }
+  },
+  {
+   "close_approach_date": "2040-01-03",
+   "close_approach_date_full": "2040-Jan-03 13:18",
+   "epoch_date_close_approach": 2209209480000,
+   "miss_distance": {
+    "astronomical": "0.2423681353",
+    "kilometers": "36257756.796751811",
+    "lunar": "94.2812046317",
+    "miles": "22529525.3655285518"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "39594.8804415048",
+    "kilometers_per_second": "10.9985779004",
+    "miles_per_hour": "24602.718905445"
+   }
+  },
+  {
+   "close_approach_date": "2040-10-02",
+   "close_approach_date_full": "2040-Oct-02 19:29",
+   "epoch_date_close_approach": 2232818940000,
+   "miss_distance": {
+    "astronomical": "0.4461025976",
+    "kilometers": "66735998.402427112",
+    "lunar": "173.5339104664",
+    "miles": "41467826.5186016656"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37818.8010864389",
+    "kilometers_per_second": "10.505222524",
+    "miles_per_hour": "23499.1322639598"
+   }
+  },
+  {
+   "close_approach_date": "2041-07-09",
+   "close_approach_date_full": "2041-Jul-09 05:08",
+   "epoch_date_close_approach": 2256959280000,
+   "miss_distance": {
+    "astronomical": "0.334212637",
+    "kilometers": "49997498.62228319",
+    "lunar": "130.008715793",
+    "miles": "31067005.047720422"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "57731.5788105157",
+    "kilometers_per_second": "16.0365496696",
+    "miles_per_hour": "35872.1579559007"
+   }
+  },
+  {
+   "close_approach_date": "2046-11-21",
+   "close_approach_date_full": "2046-Nov-21 12:39",
+   "epoch_date_close_approach": 2426416740000,
+   "miss_distance": {
+    "astronomical": "0.3399782039",
+    "kilometers": "50860015.149865693",
+    "lunar": "132.2515213171",
+    "miles": "31602947.9659568434"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33123.9951161402",
+    "kilometers_per_second": "9.2011097545",
+    "miles_per_hour": "20581.9624098039"
+   }
+  },
+  {
+   "close_approach_date": "2047-04-03",
+   "close_approach_date_full": "2047-Apr-03 09:22",
+   "epoch_date_close_approach": 2437896120000,
+   "miss_distance": {
+    "astronomical": "0.2142781718",
+    "kilometers": "32055558.088774066",
+    "lunar": "83.3542088302",
+    "miles": "19918400.1678754708"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40608.3361838656",
+    "kilometers_per_second": "11.2800933844",
+    "miles_per_hour": "25232.4408915802"
+   }
+  },
+  {
+   "close_approach_date": "2047-08-29",
+   "close_approach_date_full": "2047-Aug-29 22:34",
+   "epoch_date_close_approach": 2450730840000,
+   "miss_distance": {
+    "astronomical": "0.4074932757",
+    "kilometers": "60960126.084042759",
+    "lunar": "158.5148842473",
+    "miles": "37878865.8822737142"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "31184.1484418009",
+    "kilometers_per_second": "8.6622634561",
+    "miles_per_hour": "19376.6171248512"
+   }
+  },
+  {
+   "close_approach_date": "2052-12-22",
+   "close_approach_date_full": "2052-Dec-22 12:24",
+   "epoch_date_close_approach": 2618483040000,
+   "miss_distance": {
+    "astronomical": "0.3954528864",
+    "kilometers": "59158909.490791968",
+    "lunar": "153.8311728096",
+    "miles": "36759641.7903384384"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "66236.0499885398",
+    "kilometers_per_second": "18.3989027746",
+    "miles_per_hour": "41156.5056164902"
+   }
+  },
+  {
+   "close_approach_date": "2053-10-19",
+   "close_approach_date_full": "2053-Oct-19 09:57",
+   "epoch_date_close_approach": 2644480620000,
+   "miss_distance": {
+    "astronomical": "0.4304906716",
+    "kilometers": "64400487.526229492",
+    "lunar": "167.4608712524",
+    "miles": "40016607.3540593096"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38067.8432513152",
+    "kilometers_per_second": "10.5744009031",
+    "miles_per_hour": "23653.8773802408"
+   }
+  },
+  {
+   "close_approach_date": "2054-06-14",
+   "close_approach_date_full": "2054-Jun-14 01:40",
+   "epoch_date_close_approach": 2665014000000,
+   "miss_distance": {
+    "astronomical": "0.2097447648",
+    "kilometers": "31377370.057730976",
+    "lunar": "81.5907135072",
+    "miles": "19496993.6662644288"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38878.6878942552",
+    "kilometers_per_second": "10.7996355262",
+    "miles_per_hour": "24157.7047085165"
+   }
+  },
+  {
+   "close_approach_date": "2057-11-18",
+   "close_approach_date_full": "2057-Nov-18 00:35",
+   "epoch_date_close_approach": 2773269300000,
+   "miss_distance": {
+    "astronomical": "0.1099544935",
+    "kilometers": "16448958.024528845",
+    "lunar": "42.7722979715",
+    "miles": "10220908.566614261"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "42310.9370710343",
+    "kilometers_per_second": "11.7530380753",
+    "miles_per_hour": "26290.3708706102"
+   }
+  },
+  {
+   "close_approach_date": "2059-12-22",
+   "close_approach_date_full": "2059-Dec-22 03:10",
+   "epoch_date_close_approach": 2839288200000,
+   "miss_distance": {
+    "astronomical": "0.2603380182",
+    "kilometers": "38946013.002741234",
+    "lunar": "101.2714890798",
+    "miles": "24199930.3142236692"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "25510.3175329783",
+    "kilometers_per_second": "7.0861993147",
+    "miles_per_hour": "15851.1192470886"
+   }
+  },
+  {
+   "close_approach_date": "2060-02-20",
+   "close_approach_date_full": "2060-Feb-20 03:53",
+   "epoch_date_close_approach": 2844474780000,
+   "miss_distance": {
+    "astronomical": "0.2341948717",
+    "kilometers": "35035053.971243279",
+    "lunar": "91.1018050913",
+    "miles": "21769773.0599400902"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34165.8272756066",
+    "kilometers_per_second": "9.4905075766",
+    "miles_per_hour": "21229.3163980012"
+   }
+  },
+  {
+   "close_approach_date": "2060-09-18",
+   "close_approach_date_full": "2060-Sep-18 13:56",
+   "epoch_date_close_approach": 2862741360000,
+   "miss_distance": {
+    "astronomical": "0.4401760753",
+    "kilometers": "65849403.289839611",
+    "lunar": "171.2284932917",
+    "miles": "40916921.8614281918"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35999.492523398",
+    "kilometers_per_second": "9.9998590343",
+    "miles_per_hour": "22368.6846737747"
+   }
+  },
+  {
+   "close_approach_date": "2061-07-21",
+   "close_approach_date_full": "2061-Jul-21 11:49",
+   "epoch_date_close_approach": 2889172140000,
+   "miss_distance": {
+    "astronomical": "0.4963105503",
+    "kilometers": "74247001.183407861",
+    "lunar": "193.0648040667",
+    "miles": "46134947.2294400418"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "77844.1279861325",
+    "kilometers_per_second": "21.623368885",
+    "miles_per_hour": "48369.3138589388"
+   }
+  },
+  {
+   "close_approach_date": "2066-11-04",
+   "close_approach_date_full": "2066-Nov-04 07:23",
+   "epoch_date_close_approach": 3056080980000,
+   "miss_distance": {
+    "astronomical": "0.3949276962",
+    "kilometers": "59080342.155527094",
+    "lunar": "153.6268738218",
+    "miles": "36710822.3119941372"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36516.1169074309",
+    "kilometers_per_second": "10.1433658076",
+    "miles_per_hour": "22689.6949750645"
+   }
+  },
+  {
+   "close_approach_date": "2067-05-07",
+   "close_approach_date_full": "2067-May-07 15:44",
+   "epoch_date_close_approach": 3072008640000,
+   "miss_distance": {
+    "astronomical": "0.1954104349",
+    "kilometers": "29232984.836813663",
+    "lunar": "76.0146591761",
+    "miles": "18164534.4769400294"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "39169.1304910847",
+    "kilometers_per_second": "10.8803140253",
+    "miles_per_hour": "24338.1744431965"
+   }
+  },
+  {
+   "close_approach_date": "2072-01-11",
+   "close_approach_date_full": "2072-Jan-11 11:02",
+   "epoch_date_close_approach": 3219735720000,
+   "miss_distance": {
+    "astronomical": "0.0894763276",
+    "kilometers": "13385468.024382212",
+    "lunar": "34.8062914364",
+    "miles": "8317344.1499780456"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "39840.4900608106",
+    "kilometers_per_second": "11.0668027947",
+    "miles_per_hour": "24755.3311713964"
+   }
+  },
+  {
+   "close_approach_date": "2073-01-02",
+   "close_approach_date_full": "2073-Jan-02 11:56",
+   "epoch_date_close_approach": 3250583760000,
+   "miss_distance": {
+    "astronomical": "0.2484057793",
+    "kilometers": "37160975.478970091",
+    "lunar": "96.6298481477",
+    "miles": "23090759.4298896158"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "41389.7078324822",
+    "kilometers_per_second": "11.4971410646",
+    "miles_per_hour": "25717.9548473554"
+   }
+  },
+  {
+   "close_approach_date": "2073-10-04",
+   "close_approach_date_full": "2073-Oct-04 04:21",
+   "epoch_date_close_approach": 3274316460000,
+   "miss_distance": {
+    "astronomical": "0.4462368321",
+    "kilometers": "66756079.597707627",
+    "lunar": "173.5861276869",
+    "miles": "41480304.3947421726"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37914.7807849252",
+    "kilometers_per_second": "10.5318835514",
+    "miles_per_hour": "23558.7703160553"
+   }
+  },
+  {
+   "close_approach_date": "2074-07-08",
+   "close_approach_date_full": "2074-Jul-08 21:09",
+   "epoch_date_close_approach": 3298309740000,
+   "miss_distance": {
+    "astronomical": "0.326039962",
+    "kilometers": "48774883.85008094",
+    "lunar": "126.829545218",
+    "miles": "30307307.455919372"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "56557.9475759045",
+    "kilometers_per_second": "15.7105409933",
+    "miles_per_hour": "35142.909147928"
+   }
+  },
+  {
+   "close_approach_date": "2079-11-21",
+   "close_approach_date_full": "2079-Nov-21 15:45",
+   "epoch_date_close_approach": 3467807100000,
+   "miss_distance": {
+    "astronomical": "0.3416954644",
+    "kilometers": "51116913.662900828",
+    "lunar": "132.9195356516",
+    "miles": "31762577.2998463064"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33219.4636238982",
+    "kilometers_per_second": "9.2276287844",
+    "miles_per_hour": "20641.2828278606"
+   }
+  },
+  {
+   "close_approach_date": "2080-04-03",
+   "close_approach_date_full": "2080-Apr-03 12:28",
+   "epoch_date_close_approach": 3479372880000,
+   "miss_distance": {
+    "astronomical": "0.2134186849",
+    "kilometers": "31926980.679241163",
+    "lunar": "83.0198684261",
+    "miles": "19838505.8703395294"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40660.001521992",
+    "kilometers_per_second": "11.2944448672",
+    "miles_per_hour": "25264.5437234844"
+   }
+  },
+  {
+   "close_approach_date": "2080-08-28",
+   "close_approach_date_full": "2080-Aug-28 20:51",
+   "epoch_date_close_approach": 3492103860000,
+   "miss_distance": {
+    "astronomical": "0.406429447",
+    "kilometers": "60800979.57647789",
+    "lunar": "158.101054883",
+    "miles": "37779976.828019282"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "31032.4806956393",
+    "kilometers_per_second": "8.6201335266",
+    "miles_per_hour": "19282.3766855765"
+   }
+  },
+  {
+   "close_approach_date": "2085-12-23",
+   "close_approach_date_full": "2085-Dec-23 22:45",
+   "epoch_date_close_approach": 3659985900000,
+   "miss_distance": {
+    "astronomical": "0.3803176251",
+    "kilometers": "56894706.638418537",
+    "lunar": "147.9435561639",
+    "miles": "35352731.3771763306"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "64106.0735611446",
+    "kilometers_per_second": "17.8072426559",
+    "miles_per_hour": "39833.0210969234"
+   }
+  },
+  {
+   "close_approach_date": "2086-03-06",
+   "close_approach_date_full": "2086-Mar-06 03:34",
+   "epoch_date_close_approach": 3666224040000,
+   "miss_distance": {
+    "astronomical": "0.0833172564",
+    "kilometers": "12464084.091683868",
+    "lunar": "32.4104127396",
+    "miles": "7744822.7223706584"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "38548.5962695906",
+    "kilometers_per_second": "10.7079434082",
+    "miles_per_hour": "23952.5986098464"
+   }
+  },
+  {
+   "close_approach_date": "2086-10-18",
+   "close_approach_date_full": "2086-Oct-18 10:49",
+   "epoch_date_close_approach": 3685776540000,
+   "miss_distance": {
+    "astronomical": "0.4334575557",
+    "kilometers": "64844327.068126359",
+    "lunar": "168.6149891673",
+    "miles": "40292396.4568833942"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38115.9727812162",
+    "kilometers_per_second": "10.587770217",
+    "miles_per_hour": "23683.7831984174"
+   }
+  },
+  {
+   "close_approach_date": "2087-06-18",
+   "close_approach_date_full": "2087-Jun-18 02:23",
+   "epoch_date_close_approach": 3706741380000,
+   "miss_distance": {
+    "astronomical": "0.2164442542",
+    "kilometers": "32379599.402058554",
+    "lunar": "84.1968148838",
+    "miles": "20119750.1032298852"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "39799.2599282614",
+    "kilometers_per_second": "11.0553499801",
+    "miles_per_hour": "24729.7123704244"
+   }
+  },
+  {
+   "close_approach_date": "2092-12-14",
+   "close_approach_date_full": "2092-Dec-14 22:05",
+   "epoch_date_close_approach": 3880130700000,
+   "miss_distance": {
+    "astronomical": "0.2735365351",
+    "kilometers": "40920483.018140237",
+    "lunar": "106.4057121539",
+    "miles": "25426809.0906677906"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "27021.4919371658",
+    "kilometers_per_second": "7.5059699825",
+    "miles_per_hour": "16790.1042539573"
+   }
+  },
+  {
+   "close_approach_date": "2093-02-27",
+   "close_approach_date_full": "2093-Feb-27 07:35",
+   "epoch_date_close_approach": 3886558500000,
+   "miss_distance": {
+    "astronomical": "0.2323657279",
+    "kilometers": "34761417.954839573",
+    "lunar": "90.3902681531",
+    "miles": "21599743.5237211874"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35955.9524750564",
+    "kilometers_per_second": "9.9877645764",
+    "miles_per_hour": "22341.6305809593"
+   }
+  },
+  {
+   "close_approach_date": "2093-09-16",
+   "close_approach_date_full": "2093-Sep-16 07:36",
+   "epoch_date_close_approach": 3903924960000,
+   "miss_distance": {
+    "astronomical": "0.437204607",
+    "kilometers": "65404877.96138709",
+    "lunar": "170.072592123",
+    "miles": "40640706.630598242"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35543.7552255564",
+    "kilometers_per_second": "9.8732653404",
+    "miles_per_hour": "22085.5072400131"
+   }
+  },
+  {
+   "close_approach_date": "2099-10-29",
+   "close_approach_date_full": "2099-Oct-29 10:55",
+   "epoch_date_close_approach": 4096954500000,
+   "miss_distance": {
+    "astronomical": "0.0880368205",
+    "kilometers": "13170120.828372335",
+    "lunar": "34.2463231745",
+    "miles": "8183533.607254823"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "35277.2093970748",
+    "kilometers_per_second": "9.7992248325",
+    "miles_per_hour": "21919.8860278658"
+   }
+  },
+  {
+   "close_approach_date": "2099-11-01",
+   "close_approach_date_full": "2099-Nov-01 14:20",
+   "epoch_date_close_approach": 4097226000000,
+   "miss_distance": {
+    "astronomical": "0.4041909552",
+    "kilometers": "60466105.971185424",
+    "lunar": "157.2302815728",
+    "miles": "37571896.0185258912"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36983.4675563282",
+    "kilometers_per_second": "10.2731854323",
+    "miles_per_hour": "22980.0884935418"
+   }
+  },
+  {
+   "close_approach_date": "2100-04-29",
+   "close_approach_date_full": "2100-Apr-29 23:46",
+   "epoch_date_close_approach": 4112725560000,
+   "miss_distance": {
+    "astronomical": "0.0840845743",
+    "kilometers": "12578873.215136741",
+    "lunar": "32.7088994027",
+    "miles": "7816149.3762233858"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "37905.1512527484",
+    "kilometers_per_second": "10.5292086813",
+    "miles_per_hour": "23552.7868992425"
+   }
+  },
+  {
+   "close_approach_date": "2100-05-15",
+   "close_approach_date_full": "2100-May-15 11:27",
+   "epoch_date_close_approach": 4114063620000,
+   "miss_distance": {
+    "astronomical": "0.1946235379",
+    "kilometers": "29115266.721704273",
+    "lunar": "75.7085562431",
+    "miles": "18091387.8320660474"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38520.9019613376",
+    "kilometers_per_second": "10.7002505448",
+    "miles_per_hour": "23935.3904436989"
+   }
+  },
+  {
+   "close_approach_date": "2106-01-06",
+   "close_approach_date_full": "2106-Jan-06 18:10",
+   "epoch_date_close_approach": 4292244600000,
+   "miss_distance": {
+    "astronomical": "0.2350463621",
+    "kilometers": "35162435.121408727",
+    "lunar": "91.4330348569",
+    "miles": "21848924.0363733526"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36275.5735876382",
+    "kilometers_per_second": "10.0765482188",
+    "miles_per_hour": "22540.2307106078"
+   }
+  },
+  {
+   "close_approach_date": "2106-10-02",
+   "close_approach_date_full": "2106-Oct-02 14:14",
+   "epoch_date_close_approach": 4315472040000,
+   "miss_distance": {
+    "astronomical": "0.4464812666",
+    "kilometers": "66792646.478262142",
+    "lunar": "173.6812127074",
+    "miles": "41503026.0007038796"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37670.8642115951",
+    "kilometers_per_second": "10.4641289477",
+    "miles_per_hour": "23407.2100430325"
+   }
+  },
+  {
+   "close_approach_date": "2107-07-13",
+   "close_approach_date_full": "2107-Jul-13 12:29",
+   "epoch_date_close_approach": 4340003340000,
+   "miss_distance": {
+    "astronomical": "0.3591997692",
+    "kilometers": "53735520.376811604",
+    "lunar": "139.7287102188",
+    "miles": "33389704.0609999752"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "60852.0763249564",
+    "kilometers_per_second": "16.9033545347",
+    "miles_per_hour": "37811.113758693"
+   }
+  },
+  {
+   "close_approach_date": "2109-03-20",
+   "close_approach_date_full": "2109-Mar-20 16:49",
+   "epoch_date_close_approach": 4393241340000,
+   "miss_distance": {
+    "astronomical": "0.0311009358",
+    "kilometers": "4652633.750686746",
+    "lunar": "12.0982640262",
+    "miles": "2891012.5546432548"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "30334.2304783361",
+    "kilometers_per_second": "8.4261751329",
+    "miles_per_hour": "18848.5111547195"
+   }
+  },
+  {
+   "close_approach_date": "2112-11-18",
+   "close_approach_date_full": "2112-Nov-18 06:48",
+   "epoch_date_close_approach": 4508894880000,
+   "miss_distance": {
+    "astronomical": "0.3546199698",
+    "kilometers": "53050392.141544326",
+    "lunar": "137.9471682522",
+    "miles": "32963985.1164546588"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "34098.5002058014",
+    "kilometers_per_second": "9.4718056127",
+    "miles_per_hour": "21187.4819750992"
+   }
+  },
+  {
+   "close_approach_date": "2113-04-11",
+   "close_approach_date_full": "2113-Apr-11 20:56",
+   "epoch_date_close_approach": 4521387360000,
+   "miss_distance": {
+    "astronomical": "0.2087328748",
+    "kilometers": "31225993.469056676",
+    "lunar": "81.1970882972",
+    "miles": "19402932.6157310888"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40729.2899432915",
+    "kilometers_per_second": "11.3136916509",
+    "miles_per_hour": "25307.5968539302"
+   }
+  },
+  {
+   "close_approach_date": "2113-08-25",
+   "close_approach_date_full": "2113-Aug-25 14:02",
+   "epoch_date_close_approach": 4533112920000,
+   "miss_distance": {
+    "astronomical": "0.3960085998",
+    "kilometers": "59242043.031762426",
+    "lunar": "154.0473453222",
+    "miles": "36811298.5773404388"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29598.2745559678",
+    "kilometers_per_second": "8.2217429322",
+    "miles_per_hour": "18391.2167650679"
+   }
+  },
+  {
+   "close_approach_date": "2114-06-23",
+   "close_approach_date_full": "2114-Jun-23 17:09",
+   "epoch_date_close_approach": 4559216940000,
+   "miss_distance": {
+    "astronomical": "0.0946724007",
+    "kilometers": "14162789.492506509",
+    "lunar": "36.8275638723",
+    "miles": "8800349.3130234642"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "37213.1059598161",
+    "kilometers_per_second": "10.3369738777",
+    "miles_per_hour": "23122.7768670869"
+   }
+  },
+  {
+   "close_approach_date": "2118-12-27",
+   "close_approach_date_full": "2118-Dec-27 07:14",
+   "epoch_date_close_approach": 4701568440000,
+   "miss_distance": {
+    "astronomical": "0.3509678557",
+    "kilometers": "52504043.651187359",
+    "lunar": "136.5264958673",
+    "miles": "32624499.9066851942"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "59919.1612686385",
+    "kilometers_per_second": "16.6442114635",
+    "miles_per_hour": "37231.4366227271"
+   }
+  },
+  {
+   "close_approach_date": "2119-10-17",
+   "close_approach_date_full": "2119-Oct-17 10:22",
+   "epoch_date_close_approach": 4726981320000,
+   "miss_distance": {
+    "astronomical": "0.4364605212",
+    "kilometers": "65293564.310609844",
+    "lunar": "169.7831427468",
+    "miles": "40571539.5353260872"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38149.5726690102",
+    "kilometers_per_second": "10.5971035192",
+    "miles_per_hour": "23704.6608620303"
+   }
+  },
+  {
+   "close_approach_date": "2120-06-23",
+   "close_approach_date_full": "2120-Jun-23 17:41",
+   "epoch_date_close_approach": 4748607660000,
+   "miss_distance": {
+    "astronomical": "0.2297286513",
+    "kilometers": "34366916.912452731",
+    "lunar": "89.3644453557",
+    "miles": "21354611.9428844478"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "41884.2097954052",
+    "kilometers_per_second": "11.6345027209",
+    "miles_per_hour": "26025.2191364839"
+   }
+  },
+  {
+   "close_approach_date": "2125-12-11",
+   "close_approach_date_full": "2125-Dec-11 21:03",
+   "epoch_date_close_approach": 4921160580000,
+   "miss_distance": {
+    "astronomical": "0.2845549359",
+    "kilometers": "42568812.308626533",
+    "lunar": "110.6918700651",
+    "miles": "26451033.4178628354"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "28123.6159762993",
+    "kilometers_per_second": "7.812115549",
+    "miles_per_hour": "17474.9212714955"
+   }
+  },
+  {
+   "close_approach_date": "2126-03-06",
+   "close_approach_date_full": "2126-Mar-06 17:04",
+   "epoch_date_close_approach": 4928490240000,
+   "miss_distance": {
+    "astronomical": "0.2297791219",
+    "kilometers": "34374467.206710353",
+    "lunar": "89.3840784191",
+    "miles": "21359303.4781867514"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37251.8923299764",
+    "kilometers_per_second": "10.3477478694",
+    "miles_per_hour": "23146.8772091456"
+   }
+  },
+  {
+   "close_approach_date": "2126-09-15",
+   "close_approach_date_full": "2126-Sep-15 11:51",
+   "epoch_date_close_approach": 4945146660000,
+   "miss_distance": {
+    "astronomical": "0.4332831254",
+    "kilometers": "64818232.666782898",
+    "lunar": "168.5471357806",
+    "miles": "40276182.1477560724"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35095.2683900778",
+    "kilometers_per_second": "9.7486856639",
+    "miles_per_hour": "21806.8349616014"
+   }
+  },
+  {
+   "close_approach_date": "2128-08-16",
+   "close_approach_date_full": "2128-Aug-16 11:11",
+   "epoch_date_close_approach": 5005710660000,
+   "miss_distance": {
+    "astronomical": "0.1208459042",
+    "kilometers": "18078289.866544054",
+    "lunar": "47.0090567338",
+    "miles": "11233328.4267097852"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "37119.3413210716",
+    "kilometers_per_second": "10.3109281447",
+    "miles_per_hour": "23064.5151669736"
+   }
+  },
+  {
+   "close_approach_date": "2132-10-31",
+   "close_approach_date_full": "2132-Oct-31 20:18",
+   "epoch_date_close_approach": 5138540280000,
+   "miss_distance": {
+    "astronomical": "0.4065099392",
+    "kilometers": "60813021.038149504",
+    "lunar": "158.1323663488",
+    "miles": "37787459.0453469952"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37132.4987093074",
+    "kilometers_per_second": "10.3145829748",
+    "miles_per_hour": "23072.6906563471"
+   }
+  },
+  {
+   "close_approach_date": "2133-05-18",
+   "close_approach_date_full": "2133-May-18 17:00",
+   "epoch_date_close_approach": 5155722000000,
+   "miss_distance": {
+    "astronomical": "0.1945102922",
+    "kilometers": "29098325.406197614",
+    "lunar": "75.6645036658",
+    "miles": "18080860.9867465132"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38264.5165640371",
+    "kilometers_per_second": "10.6290323789",
+    "miles_per_hour": "23776.0825283596"
+   }
+  },
+  {
+   "close_approach_date": "2139-01-08",
+   "close_approach_date_full": "2139-Jan-08 00:03",
+   "epoch_date_close_approach": 5333731380000,
+   "miss_distance": {
+    "astronomical": "0.2338934617",
+    "kilometers": "34989963.677246579",
+    "lunar": "90.9845566013",
+    "miles": "21741755.2504536302"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35361.4868965494",
+    "kilometers_per_second": "9.822635249",
+    "miles_per_hour": "21972.2527885809"
+   }
+  },
+  {
+   "close_approach_date": "2139-10-02",
+   "close_approach_date_full": "2139-Oct-02 12:21",
+   "epoch_date_close_approach": 5356844460000,
+   "miss_distance": {
+    "astronomical": "0.4455118181",
+    "kilometers": "66647619.047587447",
+    "lunar": "173.3040972409",
+    "miles": "41412910.1340108886"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37567.89734161",
+    "kilometers_per_second": "10.4355270393",
+    "miles_per_hour": "23343.2304342909"
+   }
+  },
+  {
+   "close_approach_date": "2140-07-13",
+   "close_approach_date_full": "2140-Jul-13 08:36",
+   "epoch_date_close_approach": 5381454960000,
+   "miss_distance": {
+    "astronomical": "0.3643922199",
+    "kilometers": "54512299.941611613",
+    "lunar": "141.7485735411",
+    "miles": "33872372.5009337394"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "61484.9044586598",
+    "kilometers_per_second": "17.0791401274",
+    "miles_per_hour": "38204.3285509934"
+   }
+  },
+  {
+   "close_approach_date": "2145-11-19",
+   "close_approach_date_full": "2145-Nov-19 04:00",
+   "epoch_date_close_approach": 5550350400000,
+   "miss_distance": {
+    "astronomical": "0.352678143",
+    "kilometers": "52759898.98835541",
+    "lunar": "137.191797627",
+    "miles": "32783481.041148258"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33933.7081891112",
+    "kilometers_per_second": "9.4260300525",
+    "miles_per_hour": "21085.0866245063"
+   }
+  },
+  {
+   "close_approach_date": "2146-04-11",
+   "close_approach_date_full": "2146-Apr-11 07:44",
+   "epoch_date_close_approach": 5562719040000,
+   "miss_distance": {
+    "astronomical": "0.2091264751",
+    "kilometers": "31284875.235568037",
+    "lunar": "81.3501988139",
+    "miles": "19439520.0488594306"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40708.8347443873",
+    "kilometers_per_second": "11.3080096512",
+    "miles_per_hour": "25294.8867888111"
+   }
+  },
+  {
+   "close_approach_date": "2146-08-26",
+   "close_approach_date_full": "2146-Aug-26 23:21",
+   "epoch_date_close_approach": 5574612060000,
+   "miss_distance": {
+    "astronomical": "0.3968052402",
+    "kilometers": "59361218.738758374",
+    "lunar": "154.3572384378",
+    "miles": "36885350.9278146012"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "29897.7829558425",
+    "kilometers_per_second": "8.30493971",
+    "miles_per_hour": "18577.3196372011"
+   }
+  },
+  {
+   "close_approach_date": "2151-12-26",
+   "close_approach_date_full": "2151-Dec-26 23:15",
+   "epoch_date_close_approach": 5742918900000,
+   "miss_distance": {
+    "astronomical": "0.3643980616",
+    "kilometers": "54513173.847488792",
+    "lunar": "141.7508459624",
+    "miles": "33872915.5208656496"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "61837.4180931455",
+    "kilometers_per_second": "17.1770605814",
+    "miles_per_hour": "38423.3668145992"
+   }
+  },
+  {
+   "close_approach_date": "2152-10-18",
+   "close_approach_date_full": "2152-Oct-18 02:28",
+   "epoch_date_close_approach": 5768504880000,
+   "miss_distance": {
+    "astronomical": "0.4342717702",
+    "kilometers": "64966131.823049474",
+    "lunar": "168.9317186078",
+    "miles": "40368082.4219877812"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38128.4039750368",
+    "kilometers_per_second": "10.5912233264",
+    "miles_per_hour": "23691.5074588221"
+   }
+  },
+  {
+   "close_approach_date": "2153-06-21",
+   "close_approach_date_full": "2153-Jun-21 15:37",
+   "epoch_date_close_approach": 5789806620000,
+   "miss_distance": {
+    "astronomical": "0.2230650245",
+    "kilometers": "33370052.536697815",
+    "lunar": "86.7722945305",
+    "miles": "20735189.142807247"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40653.2573142448",
+    "kilometers_per_second": "11.2925714762",
+    "miles_per_hour": "25260.353135065"
+   }
+  },
+  {
+   "close_approach_date": "2158-12-16",
+   "close_approach_date_full": "2158-Dec-16 12:42",
+   "epoch_date_close_approach": 5962941720000,
+   "miss_distance": {
+    "astronomical": "0.2750599559",
+    "kilometers": "41148383.524933933",
+    "lunar": "106.9983228451",
+    "miles": "25568419.8990089554"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "27063.2498107381",
+    "kilometers_per_second": "7.5175693919",
+    "miles_per_hour": "16816.0509726778"
+   }
+  },
+  {
+   "close_approach_date": "2159-03-01",
+   "close_approach_date_full": "2159-Mar-01 20:18",
+   "epoch_date_close_approach": 5969449080000,
+   "miss_distance": {
+    "astronomical": "0.2313268664",
+    "kilometers": "34606006.487214568",
+    "lunar": "89.9861510296",
+    "miles": "21503175.3156663184"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36190.6888940942",
+    "kilometers_per_second": "10.0529691372",
+    "miles_per_hour": "22487.4866631109"
+   }
+  },
+  {
+   "close_approach_date": "2159-09-18",
+   "close_approach_date_full": "2159-Sep-18 02:19",
+   "epoch_date_close_approach": 5986750740000,
+   "miss_distance": {
+    "astronomical": "0.435573248",
+    "kilometers": "65160830.12978176",
+    "lunar": "169.437993472",
+    "miles": "40489062.339877888"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35515.4719566808",
+    "kilometers_per_second": "9.8654088769",
+    "miles_per_hour": "22067.9331166387"
+   }
+  },
+  {
+   "close_approach_date": "2165-11-03",
+   "close_approach_date_full": "2165-Nov-03 13:19",
+   "epoch_date_close_approach": 6180153540000,
+   "miss_distance": {
+    "astronomical": "0.4005821762",
+    "kilometers": "59926240.319484694",
+    "lunar": "155.8264665418",
+    "miles": "37236439.0579050172"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36864.1981804842",
+    "kilometers_per_second": "10.2400550501",
+    "miles_per_hour": "22905.9791416459"
+   }
+  },
+  {
+   "close_approach_date": "2166-05-13",
+   "close_approach_date_full": "2166-May-13 17:46",
+   "epoch_date_close_approach": 6196671960000,
+   "miss_distance": {
+    "astronomical": "0.1951827679",
+    "kilometers": "29198926.338544373",
+    "lunar": "75.9260967131",
+    "miles": "18143371.5074554274"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38766.3885014562",
+    "kilometers_per_second": "10.7684412504",
+    "miles_per_hour": "24087.9262330298"
+   }
+  },
+  {
+   "close_approach_date": "2169-11-07",
+   "close_approach_date_full": "2169-Nov-07 01:41",
+   "epoch_date_close_approach": 6306687660000,
+   "miss_distance": {
+    "astronomical": "0.1396210383",
+    "kilometers": "20887009.936868421",
+    "lunar": "54.3125838987",
+    "miles": "12978586.1497333698"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "45410.4825496661",
+    "kilometers_per_second": "12.6140229305",
+    "miles_per_hour": "28216.3078931522"
+   }
+  },
+  {
+   "close_approach_date": "2172-01-06",
+   "close_approach_date_full": "2172-Jan-06 14:41",
+   "epoch_date_close_approach": 6374990460000,
+   "miss_distance": {
+    "astronomical": "0.241659791",
+    "kilometers": "36151789.99824517",
+    "lunar": "94.005658699",
+    "miles": "22463680.650196546"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38856.9334365122",
+    "kilometers_per_second": "10.7935926213",
+    "miles_per_hour": "24144.1873344817"
+   }
+  },
+  {
+   "close_approach_date": "2172-10-04",
+   "close_approach_date_full": "2172-Oct-04 03:55",
+   "epoch_date_close_approach": 6398452500000,
+   "miss_distance": {
+    "astronomical": "0.4454333887",
+    "kilometers": "66635886.176402069",
+    "lunar": "173.2735882043",
+    "miles": "41405619.6659197922"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "37746.2539519628",
+    "kilometers_per_second": "10.4850705422",
+    "miles_per_hour": "23454.0542958738"
+   }
+  },
+  {
+   "close_approach_date": "2173-07-11",
+   "close_approach_date_full": "2173-Jul-11 20:50",
+   "epoch_date_close_approach": 6422705400000,
+   "miss_distance": {
+    "astronomical": "0.3417203901",
+    "kilometers": "51120642.494529087",
+    "lunar": "132.9292317489",
+    "miles": "31764894.2883799206"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "58485.3774710483",
+    "kilometers_per_second": "16.2459381864",
+    "miles_per_hour": "36340.5391291633"
+   }
+  },
+  {
+   "close_approach_date": "2178-11-21",
+   "close_approach_date_full": "2178-Nov-21 22:42",
+   "epoch_date_close_approach": 6591969720000,
+   "miss_distance": {
+    "astronomical": "0.3459053705",
+    "kilometers": "51746706.648360835",
+    "lunar": "134.5571891245",
+    "miles": "32153912.514556123"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "33349.2901628954",
+    "kilometers_per_second": "9.2636917119",
+    "miles_per_hour": "20721.9519903835"
+   }
+  },
+  {
+   "close_approach_date": "2179-04-07",
+   "close_approach_date_full": "2179-Apr-07 18:55",
+   "epoch_date_close_approach": 6603792900000,
+   "miss_distance": {
+    "astronomical": "0.2114594224",
+    "kilometers": "31633879.182470288",
+    "lunar": "82.2577153136",
+    "miles": "19656381.0454864544"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "40675.631941579",
+    "kilometers_per_second": "11.2987866504",
+    "miles_per_hour": "25274.2558583661"
+   }
+  },
+  {
+   "close_approach_date": "2179-08-30",
+   "close_approach_date_full": "2179-Aug-30 05:41",
+   "epoch_date_close_approach": 6616273260000,
+   "miss_distance": {
+    "astronomical": "0.402319322",
+    "kilometers": "60186113.63104414",
+    "lunar": "156.502216258",
+    "miles": "37397916.845883532"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "30837.6058350023",
+    "kilometers_per_second": "8.5660016208",
+    "miles_per_hour": "19161.2890256435"
+   }
+  },
+  {
+   "close_approach_date": "2183-12-31",
+   "close_approach_date_full": "2183-Dec-31 05:01",
+   "epoch_date_close_approach": 6753128460000,
+   "miss_distance": {
+    "astronomical": "0.1025524428",
+    "kilometers": "15341627.006176836",
+    "lunar": "39.8929002492",
+    "miles": "9532844.9777428968"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "41451.9515961109",
+    "kilometers_per_second": "11.5144309989",
+    "miles_per_hour": "25756.6307014835"
+   }
+  },
+  {
+   "close_approach_date": "2184-12-25",
+   "close_approach_date_full": "2184-Dec-25 20:15",
+   "epoch_date_close_approach": 6784287300000,
+   "miss_distance": {
+    "astronomical": "0.3777232451",
+    "kilometers": "56506592.916447937",
+    "lunar": "146.9343423439",
+    "miles": "35111568.6932060506"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "63701.2152069941",
+    "kilometers_per_second": "17.6947820019",
+    "miles_per_hour": "39581.4578601458"
+   }
+  },
+  {
+   "close_approach_date": "2185-10-19",
+   "close_approach_date_full": "2185-Oct-19 13:54",
+   "epoch_date_close_approach": 6810011640000,
+   "miss_distance": {
+    "astronomical": "0.4331592006",
+    "kilometers": "64799693.780662722",
+    "lunar": "168.4989290334",
+    "miles": "40264662.6180886836"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38164.6736719621",
+    "kilometers_per_second": "10.6012982422",
+    "miles_per_hour": "23714.0440380034"
+   }
+  },
+  {
+   "close_approach_date": "2186-06-20",
+   "close_approach_date_full": "2186-Jun-20 05:24",
+   "epoch_date_close_approach": 6831062640000,
+   "miss_distance": {
+    "astronomical": "0.219065301",
+    "kilometers": "32771702.42050887",
+    "lunar": "85.216402089",
+    "miles": "20363391.621087606"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "39912.1976325784",
+    "kilometers_per_second": "11.0867215646",
+    "miles_per_hour": "24799.8874678651"
+   }
+  },
+  {
+   "close_approach_date": "2191-12-17",
+   "close_approach_date_full": "2191-Dec-17 08:58",
+   "epoch_date_close_approach": 7004393880000,
+   "miss_distance": {
+    "astronomical": "0.2750338376",
+    "kilometers": "41144476.282885912",
+    "lunar": "106.9881628264",
+    "miles": "25565992.0513811056"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "26913.6879446908",
+    "kilometers_per_second": "7.4760244291",
+    "miles_per_hour": "16723.1190454108"
+   }
+  },
+  {
+   "close_approach_date": "2192-03-01",
+   "close_approach_date_full": "2192-Mar-01 00:35",
+   "epoch_date_close_approach": 7010843700000,
+   "miss_distance": {
+    "astronomical": "0.2310137662",
+    "kilometers": "34559167.364197994",
+    "lunar": "89.8643550518",
+    "miles": "21474070.8342165572"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36177.0719450904",
+    "kilometers_per_second": "10.0491866514",
+    "miles_per_hour": "22479.025620548"
+   }
+  },
+  {
+   "close_approach_date": "2192-09-17",
+   "close_approach_date_full": "2192-Sep-17 14:16",
+   "epoch_date_close_approach": 7028172960000,
+   "miss_distance": {
+    "astronomical": "0.4357562586",
+    "kilometers": "65188208.125729182",
+    "lunar": "169.5091845954",
+    "miles": "40506074.2377074316"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "35513.5114312165",
+    "kilometers_per_second": "9.8648642864",
+    "miles_per_hour": "22066.7149223578"
+   }
+  },
+  {
+   "close_approach_date": "2197-08-15",
+   "close_approach_date_full": "2197-Aug-15 20:55",
+   "epoch_date_close_approach": 7183112100000,
+   "miss_distance": {
+    "astronomical": "0.016050605",
+    "kilometers": "2401136.32021135",
+    "lunar": "6.243685345",
+    "miles": "1491996.92456263"
+   },
+   "orbiting_body": "Mars",
+   "relative_velocity": {
+    "kilometers_per_hour": "31587.8767749176",
+    "kilometers_per_second": "8.7744102153",
+    "miles_per_hour": "19627.4782105037"
+   }
+  },
+  {
+   "close_approach_date": "2198-02-22",
+   "close_approach_date_full": "2198-Feb-22 20:45",
+   "epoch_date_close_approach": 7199613900000,
+   "miss_distance": {
+    "astronomical": "0.0889789004",
+    "kilometers": "13311053.974782148",
+    "lunar": "34.6127922556",
+    "miles": "8271105.4036757224"
+   },
+   "orbiting_body": "Venus",
+   "relative_velocity": {
+    "kilometers_per_hour": "39834.9683218955",
+    "kilometers_per_second": "11.0652689783",
+    "miles_per_hour": "24751.9001775689"
+   }
+  },
+  {
+   "close_approach_date": "2198-11-03",
+   "close_approach_date_full": "2198-Nov-03 03:09",
+   "epoch_date_close_approach": 7221496140000,
+   "miss_distance": {
+    "astronomical": "0.4037110965",
+    "kilometers": "60394320.131764455",
+    "lunar": "157.0436165385",
+    "miles": "37527290.366301279"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "36994.2667905712",
+    "kilometers_per_second": "10.2761852196",
+    "miles_per_hour": "22986.7987177302"
+   }
+  },
+  {
+   "close_approach_date": "2199-05-16",
+   "close_approach_date_full": "2199-May-16 08:07",
+   "epoch_date_close_approach": 7238275620000,
+   "miss_distance": {
+    "astronomical": "0.1955595758",
+    "kilometers": "29255295.997783546",
+    "lunar": "76.0726749862",
+    "miles": "18178397.9895070948"
+   },
+   "orbiting_body": "Earth",
+   "relative_velocity": {
+    "kilometers_per_hour": "38564.443589953",
+    "kilometers_per_second": "10.7123454417",
+    "miles_per_hour": "23962.4455184349"
+   }
+  }
+ ],
+ "designation": "2013 VQ4",
+ "estimated_diameter": {
+  "feet": {
+   "estimated_diameter_max": 820.3988255998,
+   "estimated_diameter_min": 366.8935085404
+  },
+  "kilometers": {
+   "estimated_diameter_max": 0.250057554,
+   "estimated_diameter_min": 0.1118291378
+  },
+  "meters": {
+   "estimated_diameter_max": 250.057554041,
+   "estimated_diameter_min": 111.8291378246
+  },
+  "miles": {
+   "estimated_diameter_max": 0.1553785124,
+   "estimated_diameter_min": 0.0694873832
+  }
+ },
+ "id": "3653472",
+ "is_potentially_hazardous_asteroid": false,
+ "is_sentry_object": false,
+ "name": "(2013 VQ4)",
+ "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3653472",
+ "neo_reference_id": "3653472",
+ "orbital_data": {
+  "aphelion_distance": "1.438547349529102",
+  "ascending_node_longitude": "207.6479851124053",
+  "data_arc_in_days": 2812,
+  "eccentricity": ".2895091062432678",
+  "epoch_osculation": "2461000.5",
+  "equinox": "J2000",
+  "first_observation_date": "2013-11-04",
+  "inclination": "13.55679726164018",
+  "jupiter_tisserand_invariant": "5.526",
+  "last_observation_date": "2021-07-17",
+  "mean_anomaly": "314.0262838479379",
+  "mean_motion": ".836477863270345",
+  "minimum_orbit_intersection": ".194931",
+  "observations_used": 64,
+  "orbit_class": {
+   "orbit_class_type": "APO",
+   "orbit_class_description": "Near-Earth asteroid orbits which cross the Earth\u2019s orbit similar to that of 1862 Apollo",
+   "orbit_class_range": "a (semi-major axis) > 1.0 AU; q (perihelion) < 1.017 AU"
+  },
+  "orbit_determination_date": "2022-05-02 06:06:44",
+  "orbit_id": "30",
+  "orbit_uncertainty": "0",
+  "orbital_period": "430.3760037265325",
+  "perihelion_argument": "343.8017826432455",
+  "perihelion_distance": ".7926076575418105",
+  "perihelion_time": "2461055.461067316618",
+  "semi_major_axis": "1.115577503535456"
+ }
+}
