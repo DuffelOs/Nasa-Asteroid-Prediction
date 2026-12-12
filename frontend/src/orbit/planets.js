@@ -31,7 +31,7 @@ export const PLANETS = [
   },
   {
     name: 'Earth',
-    color: '#5b9bd5',
+    color: '#6fa8f0',
     radius: 0.15,
     orbit: fromJpl({ a: 1.00000261, e: 0.01671123, I: -0.00001531, L: 100.46457166, varpi: 102.93768193, Omega: 0 }),
   },

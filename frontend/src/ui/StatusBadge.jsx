@@ -18,12 +18,12 @@ export default function StatusBadge() {
 
   if (status !== 'ready') return null;
   return (
-    <p className="status">
-      <span className={cache === 'HIT' ? 'status__cache status__cache--hit' : 'status__cache'}>
+    <>
+      <span className={cache === 'HIT' ? 'signal signal--cached' : 'signal'}>
         {cache === 'HIT' ? 'Served from Redis cache' : 'Fetched live from NASA'}
       </span>
       {remaining !== null && <span>{remaining} NASA requests left this hour</span>}
       {orbitsMissing > 0 && <span>{orbitsMissing} orbits not loaded yet</span>}
-    </p>
+    </>
   );
 }

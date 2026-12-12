@@ -21,12 +21,15 @@ solar system.
 
 - **This week's close approaches:** every asteroid passing Earth in the next 7 days,
   with miss distance (in lunar distances and km), relative speed and estimated size.
+  Each row plots its miss distance on a log scale against the Moon's distance.
   You can sort by date, distance or size, and filter to *potentially hazardous* asteroids.
 - **3D orbital simulation:** the Sun, Mercury, Venus, Earth, Mars and every asteroid,
   each on its own orbit. You can play, pause and change the speed (1 day, 1 week or
-  1 month per second).
+  1 month per second), or drag through the week on a timeline that marks each
+  closest approach.
 - **Select an asteroid** in the list or in the scene. A reticle locks onto it, the camera
-  follows it, and its orbit is highlighted. **Jump to closest approach** moves the
+  flies in and follows it, and its orbit is highlighted, both in the scene and in a
+  top-down diagram next to Earth's. **Jump to closest approach** moves the
   simulation clock to the moment it passes Earth.
 - **Predicted future approaches:** NASA's predicted close approaches to Earth for the
   selected asteroid over the coming decades.

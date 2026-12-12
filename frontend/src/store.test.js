@@ -57,6 +57,20 @@ describe('time controls', () => {
   });
 });
 
+describe('scrubTo', () => {
+  it('moves the clock and pauses', () => {
+    useSimStore.setState({ simJd: 100, playing: true });
+    useSimStore.getState().scrubTo(2461000.25);
+    expect(useSimStore.getState()).toMatchObject({ simJd: 2461000.25, playing: false });
+  });
+
+  it('ignores values that are not numbers', () => {
+    useSimStore.setState({ simJd: 100, playing: true });
+    useSimStore.getState().scrubTo(Number.NaN);
+    expect(useSimStore.getState()).toMatchObject({ simJd: 100, playing: true });
+  });
+});
+
 describe('selection', () => {
   it('jumpToApproach sets simJd from epoch_ms and pauses', () => {
     const a = item('1', { approach: { ...item('1').approach, epoch_ms: 1797604800000 } });

@@ -26,9 +26,10 @@ export default function Sun() {
     <group>
       <mesh>
         <sphereGeometry args={[0.4, 32, 32]} />
-        <meshBasicMaterial color="#fff4dc" />
+        {/* Brighter than white, so it's the one thing the bloom pass picks up. */}
+        <meshBasicMaterial color={[3.4, 2.9, 2.2]} toneMapped={false} />
       </mesh>
-      <sprite scale={[3.2, 3.2, 1]}>
+      <sprite scale={[3.6, 3.6, 1]}>
         <spriteMaterial map={glow} blending={AdditiveBlending} depthWrite={false} transparent />
       </sprite>
       <pointLight intensity={2.2} decay={0} color="#fff4e0" />

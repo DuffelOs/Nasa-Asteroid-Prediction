@@ -3,16 +3,12 @@ import Scene from './scene/Scene.jsx';
 import { useSimStore } from './store.js';
 import ApproachList from './ui/ApproachList.jsx';
 import DetailsCard from './ui/DetailsCard.jsx';
-import FpsMeter from './ui/FpsMeter.jsx';
-import StatusBadge from './ui/StatusBadge.jsx';
+import Intro from './ui/Intro.jsx';
+import Masthead from './ui/Masthead.jsx';
 import TimeBar from './ui/TimeBar.jsx';
-import { formatDay } from './ui/format.js';
-
-const formatRange = ({ start, end }) =>
-  `${formatDay(new Date(`${start}T00:00Z`))} to ${formatDay(new Date(`${end}T00:00Z`))}`;
 
 export default function App() {
-  const range = useSimStore((s) => s.window);
+  const status = useSimStore((s) => s.status);
 
   useEffect(() => {
     if (globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
@@ -22,19 +18,13 @@ export default function App() {
   }, []);
 
   return (
-    <div className="app">
+    <div className="app" data-status={status}>
       <Scene />
-      <header className="masthead">
-        <h1>Near-Earth asteroids</h1>
-        <p className="muted">
-          {range ? `Passing Earth ${formatRange(range)}` : 'Live data from NASA'}
-        </p>
-        <StatusBadge />
-      </header>
+      <Masthead />
       <ApproachList />
       <DetailsCard />
       <TimeBar />
-      <FpsMeter />
+      <Intro />
     </div>
   );
 }

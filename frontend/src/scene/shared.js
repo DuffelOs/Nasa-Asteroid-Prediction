@@ -5,8 +5,9 @@ import { Vector3 } from 'three';
 export const selectedPosition = new Vector3();
 
 export const COLORS = {
-  asteroid: '#aab4c6',
-  hazardous: '#f5a524',
-  selected: '#8fb8ff',
-  orbit: '#3a4a6b',
+  asteroid: '#b9b3a5',
+  hazardous: '#ffae3b',
+  selected: '#ffffff',
+  selectedOrbit: '#ece6d8',
+  orbit: '#5b5850',
 };

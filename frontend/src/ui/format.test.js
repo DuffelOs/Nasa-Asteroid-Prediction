@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { formatDiameter, formatDistance, formatUtc, cleanName } from './format.js';
+import {
+  cleanName,
+  formatDiameter,
+  formatDistance,
+  formatUtc,
+  rulerPosition,
+  splitName,
+} from './format.js';
 
 describe('format', () => {
   it('formats diameter ranges in metres or km', () => {
@@ -20,5 +27,37 @@ describe('format', () => {
   it('removes NASA parentheses from provisional names', () => {
     expect(cleanName('(2010 VQ)')).toBe('2010 VQ');
     expect(cleanName('481457 (2006 XD2)')).toBe('481457 (2006 XD2)');
+  });
+});
+
+describe('splitName', () => {
+  it('splits a numbered asteroid with a provisional designation', () => {
+    expect(splitName('481457 (2006 XD2)')).toEqual({ number: '481457', title: '2006 XD2', alt: null });
+  });
+
+  it('splits a named asteroid', () => {
+    expect(splitName('433 Eros (A898 PA)')).toEqual({ number: '433', title: 'Eros', alt: 'A898 PA' });
+    expect(splitName('99942 Apophis')).toEqual({ number: '99942', title: 'Apophis', alt: null });
+  });
+
+  it('keeps a provisional-only name whole', () => {
+    expect(splitName('(2010 VQ)')).toEqual({ number: null, title: '2010 VQ', alt: null });
+  });
+});
+
+describe('rulerPosition', () => {
+  it('maps the ends of the log ruler to 0 and 1', () => {
+    expect(rulerPosition(0.1)).toBe(0);
+    expect(rulerPosition(300)).toBe(1);
+  });
+
+  it('clamps distances off the ruler', () => {
+    expect(rulerPosition(0.001)).toBe(0);
+    expect(rulerPosition(5000)).toBe(1);
+  });
+
+  it('is logarithmic: each factor of ten is the same length', () => {
+    const decade = rulerPosition(1) - rulerPosition(0.1);
+    expect(rulerPosition(10) - rulerPosition(1)).toBeCloseTo(decade, 10);
   });
 });

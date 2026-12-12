@@ -20,8 +20,8 @@ export default function FpsMeter() {
     return () => cancelAnimationFrame(raf);
   }, []);
   return (
-    <p className="fps" title="Frames per second">
+    <span className="fps" title="Frames per second">
       {fps ?? '–'} fps
-    </p>
+    </span>
   );
 }

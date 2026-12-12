@@ -56,8 +56,8 @@ export default function Asteroids() {
           key={a.id}
           orbit={a.orbit}
           segments={192}
-          color={a.id === selectedId ? COLORS.selected : a.hazardous ? COLORS.hazardous : COLORS.orbit}
-          opacity={a.id === selectedId ? 0.9 : a.hazardous ? 0.28 : 0.18}
+          color={a.id === selectedId ? COLORS.selectedOrbit : a.hazardous ? COLORS.hazardous : COLORS.orbit}
+          opacity={a.id === selectedId ? 0.85 : a.hazardous ? 0.3 : 0.16}
         />
       ))}
 
@@ -74,7 +74,7 @@ export default function Asteroids() {
           onPointerOut={() => (document.body.style.cursor = '')}
         >
           <icosahedronGeometry args={[1, 1]} />
-          <meshStandardMaterial roughness={0.9} />
+          <meshStandardMaterial roughness={0.85} />
         </instancedMesh>
       )}
 

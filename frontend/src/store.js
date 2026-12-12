@@ -12,7 +12,7 @@ export const SPEEDS = [1, 7, 30];
 export const useSimStore = create((set, get) => ({
   simJd: dateToJd(new Date()),
   playing: true,
-  speed: 7,
+  speed: 1, // 1 day/s plays the week of data in about 7 seconds
   selectedId: null,
   hazardousOnly: false,
   sortBy: 'date',
@@ -33,6 +33,10 @@ export const useSimStore = create((set, get) => ({
     if (SPEEDS.includes(speed)) set({ speed });
   },
   resetToToday: () => set({ simJd: dateToJd(new Date()) }),
+  /** Dragging the week scrubber: move the clock and pause so it stays where it was dropped. */
+  scrubTo: (simJd) => {
+    if (Number.isFinite(simJd)) set({ simJd, playing: false });
+  },
   select: (selectedId) => set({ selectedId }),
   jumpToApproach: () => {
     const { selectedId, approaches } = get();
