@@ -84,7 +84,12 @@ class NasaClient:
             log.warning("NASA returned %s for %s", response.status_code, path)
             raise NasaUnavailable(f"NASA returned HTTP {response.status_code}")
 
-        return strip_links(response.json())
+        try:
+            body = response.json()
+        except ValueError:
+            log.warning("NASA returned a non-JSON body for %s", path)
+            raise NasaUnavailable("NASA returned an unreadable response") from None
+        return strip_links(body)
 
     def _reserve(self) -> int:
         reserve = self._settings.rate_limit_reserve

@@ -130,3 +130,10 @@ async def test_holdback_expires_so_quota_can_be_rechecked(settings):
         now[0] += 301  # past the 5-minute hold-back
         await client.get_neo("1")
         assert route.call_count == 2
+
+
+@respx.mock
+async def test_non_json_body_maps_to_unavailable(client):
+    respx.get(f"{BASE}/neo/1").respond(200, text="<html>gateway error</html>")
+    with pytest.raises(NasaUnavailable):
+        await client.get_neo("1")

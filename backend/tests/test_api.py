@@ -18,8 +18,12 @@ NOW = datetime(2026, 12, 12, 3, 0, tzinfo=UTC)
 
 
 @pytest.fixture
-async def api():
-    settings = Settings(nasa_api_key="test-key", nasa_base_url=BASE)
+def settings():
+    return Settings(nasa_api_key="test-key", nasa_base_url=BASE)
+
+
+@pytest.fixture
+async def api(settings):
     async with httpx.AsyncClient() as http:
         service = Service(
             NasaClient(http, settings),
@@ -151,3 +155,26 @@ async def test_health_reports_rate_limit_after_call(api):
     mock_nasa()
     await api.get("/api/approaches")
     assert (await api.get("/api/health")).json()["nasa_rate_limit_remaining"] == 900
+
+
+@pytest.mark.parametrize(
+    "settings",
+    [Settings(nasa_api_key="k", nasa_base_url=BASE, lookup_concurrency=1, rate_limit_reserve=20)],
+)
+@respx.mock
+async def test_approaches_partial_when_reserve_reached_mid_load(api):
+    """The quota runs low after the first lookup: later lookups are held back, not failed."""
+    respx.get(f"{BASE}/feed").respond(
+        json=load_fixture("feed.json"), headers={"X-RateLimit-Remaining": "900"}
+    )
+    for neo_id in IDS:
+        respx.get(f"{BASE}/neo/{neo_id}").respond(
+            json=load_fixture(f"neo_{neo_id}.json"),
+            headers={"X-RateLimit-Limit": "1000", "X-RateLimit-Remaining": "5"},
+        )
+    response = await api.get("/api/approaches", params={"start_date": "2026-12-12"})
+    body = response.json()
+    assert response.status_code == 200
+    assert body["count"] == 3
+    assert body["orbits_missing"] == 2
+    assert sum(item["orbit"] is not None for item in body["items"]) == 1

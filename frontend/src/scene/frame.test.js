@@ -38,3 +38,34 @@ describe('writePositions', () => {
     expect(perFrame).toBeLessThan(1);
   });
 });
+
+describe('updateInstances', async () => {
+  const { InstancedMesh, IcosahedronGeometry, MeshBasicMaterial, Raycaster, Vector3 } = await import('three');
+  const { updateInstances, selection } = await import('./frame.js');
+  const { selectedPosition } = await import('./shared.js');
+
+  const items = [{ diameter_m_max: 100 }, { diameter_m_max: 300 }];
+  const makeMesh = () => new InstancedMesh(new IcosahedronGeometry(1, 1), new MeshBasicMaterial(), 2);
+
+  it('keeps the bounding sphere around asteroids as they move, so they stay clickable', () => {
+    const mesh = makeMesh();
+    updateInstances(mesh, items, new Float32Array([1, 0, 0, -1, 0, 0]), -1);
+    mesh.computeBoundingSphere(); // three caches this on first raycast/cull
+
+    updateInstances(mesh, items, new Float32Array([40, 0, 0, -1, 0, 0]), -1);
+
+    const ray = new Raycaster(new Vector3(40, 10, 0), new Vector3(0, -1, 0));
+    const hits = ray.intersectObject(mesh);
+    expect(hits.map((h) => h.instanceId)).toContain(0);
+  });
+
+  it('reports the selected asteroid position and visibility for the camera', () => {
+    const mesh = makeMesh();
+    updateInstances(mesh, items, new Float32Array([1, 2, 3, 4, 5, 6]), 1);
+    expect(selection.visible).toBe(true);
+    expect(selectedPosition.toArray()).toEqual([4, 5, 6]);
+
+    updateInstances(mesh, items, new Float32Array([1, 2, 3, 4, 5, 6]), -1);
+    expect(selection.visible).toBe(false);
+  });
+});

@@ -23,7 +23,7 @@ export default function StatusBadge() {
         {cache === 'HIT' ? 'Served from Redis cache' : 'Fetched live from NASA'}
       </span>
       {remaining !== null && <span>{remaining} NASA requests left this hour</span>}
-      {orbitsMissing > 0 && <span>{orbitsMissing} orbits pending (rate limit)</span>}
+      {orbitsMissing > 0 && <span>{orbitsMissing} orbits not loaded yet</span>}
     </p>
   );
 }

@@ -76,8 +76,8 @@ export default function DetailsCard() {
         </dl>
       ) : (
         <p className="muted">
-          Orbit unavailable. NASA’s request limit was reached before this asteroid’s orbit
-          could be fetched, so it isn’t drawn in the 3D view.
+          Orbit data isn’t available right now, so this asteroid isn’t drawn in the 3D view.
+          It’s fetched again on the next refresh.
         </p>
       )}
 

@@ -9,8 +9,8 @@ solar system.
 - **Backend:** FastAPI. It fetches data from NASA, validates it and serves it, with a
   **Redis cache-aside** layer that keeps NASA calls within the API rate limit.
 - **Frontend:** React, with Zustand for state and Three.js for rendering. It solves
-  **Kepler's equation in the browser every frame**, drawing every asteroid in a single
-  WebGL draw call.
+  **Kepler's equation in the browser every frame**, drawing every asteroid marker in a
+  single WebGL draw call.
 - **Infrastructure:** Docker Compose (Redis, API, nginx) and GitHub Actions CI.
 
 ![Screenshot: this week's near-Earth asteroids, with the potentially hazardous asteroid 481457 (2006 XD2) selected at its closest approach](docs/screenshot.png)
@@ -55,7 +55,7 @@ depend on the API.
 
 ## Quick start
 
-You'll need Docker with Compose v2, and a free NASA API key from
+You'll need Docker with Compose v2.24 or later, and a free NASA API key from
 [api.nasa.gov](https://api.nasa.gov). The shared `DEMO_KEY` works but allows only a
 handful of requests per hour.
 
@@ -180,22 +180,23 @@ convergence at `e = 0.97`, and Earth's distance and J2000 position.
 - **Simulated time lives in a Zustand store** but is read with `getState()` inside
   `useFrame`, so advancing the clock never re-renders React components. The time bar reads
   it only 4 times a second.
-- **All asteroids are one `InstancedMesh`:** one draw call, whatever the count.
+- **All asteroid markers are one `InstancedMesh`:** one draw call, whatever the count.
+  Each orbit ellipse is a separate line, built once.
 - **Each frame, the positions are written into a preallocated `Float32Array`** so nothing
   is allocated per frame. Rotation coefficients are cached per orbit.
 - **Each orbit's ellipse is computed once** and reused.
 
-The JavaScript work for one frame takes about **0.08 ms for 500 asteroids**. That's
-measured by [`frame.test.js`](frontend/src/scene/frame.test.js), and it's a fraction of the
-16.7 ms available per frame at 60fps. An FPS counter in the corner shows the live frame
-rate.
+Propagating 500 asteroids with Kepler's equation takes about **0.08 ms per frame**. That's
+measured by [`frame.test.js`](frontend/src/scene/frame.test.js), and it's a small fraction
+of the 16.7 ms available per frame at 60fps. An FPS counter in the corner shows the live
+frame rate.
 
 ## Testing and CI
 
 | Suite | Command | What it covers |
 |---|---|---|
-| Backend (43 tests) | `cd backend && pytest` | Parsing real recorded NASA responses, cache hits and misses and TTLs, Redis-down fallback, rate-limit reserve and hold-back, error mapping (502, 503, 404, 422), key never sent in the URL or logged, and every route |
-| Frontend (36 tests) | `cd frontend && npm test` | Kepler solver, planet positions, time conversions, store logic, formatting, frame cost |
+| Backend (45 tests) | `cd backend && pytest` | Parsing real recorded NASA responses, cache hits and misses and TTLs, Redis-down fallback, rate-limit reserve and hold-back, error mapping (502, 503, 404, 422), key never sent in the URL or logged, and every route |
+| Frontend (38 tests) | `cd frontend && npm test` | Kepler solver, planet positions, time conversions, store logic, formatting, frame cost, and keeping moving asteroids clickable |
 
 Tests mock NASA with [respx](https://lundberg.github.io/respx/) and Redis with
 [fakeredis](https://github.com/cunla/fakeredis-py), so CI needs no secrets. GitHub Actions

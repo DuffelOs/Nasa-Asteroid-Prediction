@@ -1,18 +1,14 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
-import { Color, Object3D } from 'three';
+import { Color } from 'three';
 import { useSimStore, visibleApproaches } from '../store.js';
-import { writePositions } from './frame.js';
+import { selection, updateInstances, writePositions } from './frame.js';
 import OrbitLine from './OrbitLine.jsx';
 import { COLORS, selectedPosition } from './shared.js';
 import { cleanName } from '../ui/format.js';
 
-const dummy = new Object3D();
 const color = new Color();
-
-/** Marker size from estimated diameter: a few metres to ~1 km, on a log scale. */
-const markerScale = (diameterM) => 0.05 + 0.05 * Math.log10(Math.max(diameterM, 1));
 
 /**
  * Every asteroid with a known orbit, drawn as one InstancedMesh (a single draw call).
@@ -44,22 +40,13 @@ export default function Asteroids() {
 
   useFrame(() => {
     const mesh = meshRef.current;
-    if (!mesh || drawn.length === 0) return;
+    if (!mesh || drawn.length === 0) {
+      selection.visible = false;
+      return;
+    }
     writePositions(orbits, useSimStore.getState().simJd, positions);
-    for (let k = 0; k < drawn.length; k += 1) {
-      const s = markerScale(drawn[k].diameter_m_max) * (k === selectedIndex ? 1.8 : 1);
-      dummy.position.set(positions[k * 3], positions[k * 3 + 1], positions[k * 3 + 2]);
-      dummy.scale.setScalar(s);
-      dummy.updateMatrix();
-      mesh.setMatrixAt(k, dummy.matrix);
-    }
-    mesh.instanceMatrix.needsUpdate = true;
-
-    if (selectedIndex >= 0) {
-      const o = selectedIndex * 3;
-      selectedPosition.set(positions[o], positions[o + 1], positions[o + 2]);
-      reticleRef.current?.position.copy(selectedPosition);
-    }
+    updateInstances(mesh, drawn, positions, selectedIndex);
+    if (selection.visible) reticleRef.current?.position.copy(selectedPosition);
   });
 
   return (
